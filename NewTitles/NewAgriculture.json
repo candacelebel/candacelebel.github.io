@@ -1,2417 +1,2889 @@
 {
-    "period": "October 2026",
-    "updated": "As of 05 November 2026",
+    "period": "November 2026",
+    "updated": "As of 07 December 2026",
     "records": [
         {
             "topic": "10000000",
-            "oclcNumber": "1346797254",
-            "title": "International journal of agricultural sustainability",
-            "creator": "",
-            "date": "2003-",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Channel View publications",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Sustainable agriculture Periodicals",
-                "Agriculture durable Périodiques",
-                "Sustainable agriculture",
-                "Periodicals",
-                "landbouw",
-                "agriculture",
-                "bedrijfssystemen",
-                "farming systems",
-                "voedselvoorziening",
-                "food supply",
-                "duurzaamheid (sustainability)",
-                "sustainability",
-                "alternatieve landbouw",
-                "alternative farming",
-                "Alternative Farming",
-                "Organic Animal Production",
-                "Alternatieve Landbouw",
-                "Biologische dierlijke productie"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1573634163",
-            "title": "Cheese Trekking How Microbes, Landscapes, Livestock, and Human Cultures Shape Terroir",
-            "creator": "Trevor Warmedahl",
+            "oclcNumber": "1634035055",
+            "title": "Artificial intelligence in animal science. Volume 1, Revolutionizing farming and engineering",
+            "creator": "Ram Lal Yadava",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Rizzoli",
+            "publisher": "Springer",
             "isbns": [
-                "9781645022992",
-                "1645022994"
+                "9789819215300",
+                "9819215307"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Cheesemaking",
-                "Pastoral systems",
-                "Fromage Fabrication",
-                "Pastoralisme",
-                "cheese making",
-                "Essays & Travelogues",
-                "TRAVEL",
-                "COOKING",
+                "Animal industry Technological innovations",
+                "Artificial intelligence Agricultural applications",
+                "Artificial intelligence Biological applications",
+                "Industrie animale Innovations",
+                "Intelligence artificielle Applications agricoles",
+                "Intelligence artificielle Applications biologiques",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "895736122",
-            "title": "The Iraqi journal of veterinary medicine",
-            "creator": "Jāmiʻat Baghdād",
-            "date": "1977",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "University of Baghdad",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Veterinary medicine Periodicals",
-                "Veterinary medicine Iraq Periodicals",
-                "Médecine vétérinaire Périodiques",
-                "Médecine vétérinaire Irak Périodiques",
-                "Veterinary medicine",
-                "Iraq",
-                "Electronic journals",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1117044728",
-            "title": "Planta daninha",
-            "creator": "Sociedade Brasileira de Herbicidas e Ervas Daninhas",
-            "date": "1994",
-            "language": "por",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Sociedade Brasileira de Herbicidas e Ervas Daninhas",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Herbicides Periodicals",
-                "Plants Effect of herbicides on Periodicals",
-                "Weeds Control Periodicals",
-                "Herbicides Périodiques",
-                "Plantes Effets des herbicides sur Périodiques",
-                "Mauvaises herbes Lutte contre Périodiques",
-                "Herbicides",
-                "Plants Effect of herbicides on",
-                "Weeds Control",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1224681164",
-            "title": "Iran agricultural research",
-            "creator": "Dānishgāh-i Shīrāz. Dānishkadah-i Kishāvarzī.",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "College of Agriculture, Shiraz University",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Agriculture Periodicals",
-                "Agriculture Research Iran Periodicals",
-                "Agriculture Périodiques",
-                "Agriculture",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "930340009",
-            "title": "EC",
-            "creator": "Purdue University Cooperative Extension Service",
-            "date": "1965",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Purdue University, Cooperative Extension Service",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Agriculture Economic aspects Indiana",
-                "Agriculture Aspect économique Indiana",
-                "Agriculture Economic aspects",
-                "Indiana"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "947076771",
-            "title": "Salud y Tecnología Veterinaria",
-            "creator": "Universidad Peruana Cayetano Heredia Facultad de Medicina Veterinaria y Zootecnia",
-            "date": "2013",
-            "language": "spa",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Facultad de Medicina Veterinaria y Zootecnia, Universidad Peruana Cayetano Heredia",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Veterinary medicine Periodicals",
-                "Veterinary medicine Peru Periodicals",
-                "Animals Diseases Periodicals",
-                "Animals Diseases Peru Periodicals",
-                "Veterinary medicine",
-                "Animals Diseases",
-                "Peru",
-                "Electronic journals",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1290616184",
-            "title": "Integrated nematode management  : state-of-the-art and visions for the future",
-            "creator": "Richard A. Sikora",
-            "date": "2022",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "CAB International",
-            "isbns": [
-                "9781789247558",
-                "1789247551"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1290595520",
-            "title": "Tendons",
-            "creator": "Hasan Sözen",
-            "date": "2019",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781839629853",
-                "1839629851",
-                "9781839629860",
-                "183962986X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Tendons",
-                "Muscles Anatomy",
-                "Muscles Anatomie"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1388657034",
-            "title": "Why Agriculture Productivity Falls The Political Economy of Agrarian Transition",
-            "creator": "Rashed Titumir",
-            "date": "2023",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Purdue University Press",
-            "isbns": [
-                "9781612498348",
-                "1612498345",
-                "1612498353",
-                "9781612498355"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Science",
-                "Sciences",
-                "science (modern discipline)",
-                "Science / Life Sciences / Horticulture",
-                "economics irrigation biodiversity pesticides rural Green Revolution fertilisers sustainability mechanisation"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1619446366",
-            "title": "Pastoral prosperities : rethinking African drylands",
-            "creator": "Samuel F. Derbyshire",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "UCL Press",
-            "isbns": [
-                "9781806552108",
-                "1806552108"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Arid regions Africa",
-                "Pastoral systems Africa",
-                "Régions arides Afrique",
-                "Pastoralisme Afrique",
-                "Arid regions",
-                "Pastoral systems",
-                "Africa"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1619446228",
-            "title": "Voices for change : an oral history of the environmental movement in the UK, 1970-2020",
-            "creator": "Toby Butler",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "UCL Press",
-            "isbns": [
-                "9781806551781",
-                "1806551780"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Activism Great Britain History 20th century",
-                "Activism Great Britain History 21st century",
-                "Environmentalism Great Britain History 20th century",
-                "Environmentalism Great Britain History 21st century",
-                "Environmentalism History",
-                "Great Britain",
-                "1900-1999",
-                "1970-2020",
-                "2000-2099"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096645192",
-            "title": "Soil Health and Land Use Management",
+            "oclcNumber": "1229764948",
+            "title": "Researching functional ecology in Kosciuszko National Park",
             "creator": "",
-            "date": "19uu",
+            "date": "2017",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "InTech",
+            "publisher": "Australian National University",
             "isbns": [
-                "9533076143",
-                "9789533076140"
+                "9781921934407",
+                "1921934409"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Ecology Research",
+                "Climatic changes Australia",
+                "Plants Australia",
+                "Écologie Recherche",
+                "Climat Changements Australie",
+                "Nature / Ecology",
+                "Climatic changes",
+                "Plants",
+                "Kosciuszko National Park (N.S.W.)",
+                "Kosciusko National Park (N.-G. du S.)",
+                "Australia",
+                "New South Wales Kosciuszko National Park",
+                "Electronic books",
+                "Australian"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1056625764",
+            "title": "Wildly successful farming : sustainability and the new agricultural land ethic",
+            "creator": "Brian DeVore",
+            "date": "2018",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "The University of Wisconsin Press",
+            "isbns": [
+                "9780299318888",
+                "0299318885",
+                "9780299318895",
+                "0299318893"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture Middle West",
+                "Alternative agriculture Middle West",
+                "Agriculture Environmental aspects Middle West",
+                "Agricultural landscape management Middle West",
+                "Agriculture durable Midwest (États-Unis)",
+                "Agriculture Technologie appropriée Midwest (États-Unis)",
+                "Agriculture Aspect de l'environnement Midwest (États-Unis)",
+                "Agricultural landscape management",
+                "Agriculture Environmental aspects",
+                "Alternative agriculture",
+                "Sustainable agriculture",
+                "Middle West"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1630485790",
+            "title": "Sustainable agroecology : actors, practices, experiences and perceptions",
+            "creator": "Javier Becerril García",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Springer",
+            "isbns": [
+                "9789819243532",
+                "981924353X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture",
+                "Agricultural ecology",
+                "Agriculture durable",
+                "Écologie agricole",
+                "sustainable agriculture (discipline)",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "697596585",
+            "title": "First the Seed : The Political Economy of Plant Biotechnology",
+            "creator": "Jack Ralph Kloppenburg",
+            "date": "March 2005",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Wisconsin Press Chicago Distribution Center [distributor]",
+            "isbns": [
+                "9780299192440",
+                "029919244X"
             ],
             "newFormat": "eBook",
             "subjects": ""
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1423543562",
-            "title": "Disease, health and ape conservation",
-            "creator": "Alison White",
-            "date": "2023",
+            "oclcNumber": "1632429068",
+            "title": "Handbook of nanotechnology in agriculture",
+            "creator": "Azamal Husen",
+            "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Cambridge University Press",
+            "publisher": "Springer",
             "isbns": [
-                "9781009071727",
-                "1009071726"
+                "9789819204014",
+                "9819204011"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Apes Diseases",
-                "Apes Conservation"
+                "Agricultural innovations",
+                "Nanotechnology",
+                "Nanotechnologie"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1350303938",
-            "title": "Beekeeping and bee conservation : advances in research",
-            "creator": "Emerson Dechechi Chambo",
-            "date": "2016",
+            "oclcNumber": "1621479584",
+            "title": "Making nature, shaping culture : plant biodiversity in global context",
+            "creator": "Lawrence Busch",
+            "date": "1995",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "IntechOpen",
+            "publisher": "University of Nebraska Press",
             "isbns": [
-                "9535142003",
-                "9789535142003",
-                "9535124129",
-                "9789535124122"
+                "9781496248756",
+                "1496248759"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Bee culture",
-                "Apiculture",
-                "Life Sciences",
-                "Entomology",
-                "Agricultural and Biological Sciences",
-                "Melittology"
+                "Food crops Germplasm resources",
+                "Germplasm resources, Plant",
+                "Plant diversity",
+                "Cultures vivrières Ressources génétiques",
+                "Plantes Ressources génétiques",
+                "Diversité végétale"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1350301777",
-            "title": "Canine medicine : recent topics and advanced research",
-            "creator": "Hussein Abdelhay Elsayed Kaoud",
-            "date": "2016",
+            "oclcNumber": "1468693917",
+            "title": "Rice : methods and protocols",
+            "creator": "Taiji Kawakatsu",
+            "date": "2025",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "IntechOpen",
+            "publisher": "Humana Press",
             "isbns": [
-                "9535173294",
-                "9789535173298",
-                "9535128329",
-                "9789535128328"
+                "9781071642047",
+                "1071642049"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Dogs Diseases",
+                "Rice Laboratory manuals",
+                "Rice Genetics Laboratory manuals",
+                "Riz Manuels de laboratoire",
+                "Riz Génétique Manuels de laboratoire",
+                "Rice",
+                "Rice Genetics",
+                "Laboratory manuals"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586472438",
+            "title": "Veterinary patient safety",
+            "creator": "Matt McMillan",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc",
+            "isbns": [
+                "9781394250257",
+                "1394250258",
+                "9781394250240",
+                "139425024X",
+                "9781394250264",
+                "1394250266"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine Safety measures",
+                "Care of sick animals Safety measures",
+                "Patients Safety measures",
+                "Veterinarian and client",
+                "Médecine vétérinaire Sécurité Mesures",
+                "Soins aux animaux malades Sécurité Mesures",
+                "Patients Sécurité Mesures",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Care of sick animals",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586396771",
+            "title": "Practical wound management for equine veterinary nurses and technicians",
+            "creator": "Bonny Millar",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons",
+            "isbns": [
+                "9781119217329",
+                "1119217326",
+                "9781119217305",
+                "111921730X",
+                "1119217318",
+                "9781119217312"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Horses Wounds and injuries Treatment",
+                "Veterinary nursing",
+                "Chevaux Lésions et blessures Traitement",
+                "Soins infirmiers en médecine vétérinaire",
+                "Veterinary Medicine",
+                "Equine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1574796652",
+            "title": "Manual of small animal soft tissue surgery",
+            "creator": "Karen M. Tobias",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-Blackwell",
+            "isbns": [
+                "9781394242825",
+                "1394242824",
+                "9781394242801",
+                "1394242808"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary surgery",
+                "Soft tissue injuries Surgery",
+                "Chirurgie vétérinaire",
+                "Tissu mou Lésions et blessures Chirurgie"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280496",
+            "title": "Canine lameness",
+            "creator": "Felix Michael Duerr",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394241866",
+                "1394241860",
+                "9781394241859",
+                "1394241852"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Lameness in dogs",
+                "Boiterie chez le chien"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280536",
+            "title": "Honey bee medicine for the veterinary practitioner",
+            "creator": "Terry Ryan Kane",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394292530",
+                "1394292538"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Honeybee Diseases",
+                "Abeille Maladies"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280423",
+            "title": "Practical business guide to starting your veterinary practice",
+            "creator": "Mira Johnson",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394298150",
+                "1394298153",
+                "9781394298136",
+                "1394298137",
+                "9781394298143",
+                "1394298145"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine Practice Vocational guidance",
+                "Médecine vétérinaire Pratique Orientation professionnelle",
+                "Management & Leadership",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Nursing",
+                "Veterinary medicine Practice",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1585578965",
+            "title": "Performing the small animal physical examination",
+            "creator": "Ryane E. Englar",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394245673",
+                "139424567X",
+                "9781394245666",
+                "1394245661",
+                "9781394245659",
+                "1394245653"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Pet medicine",
+                "Veterinary medicine Diagnosis, Physical",
+                "Cats",
+                "Dogs",
+                "Physical Examination veterinary",
+                "Veterinary Medicine methods",
+                "Médecine des animaux familiers",
+                "Diagnostics cliniques en médecine vétérinaire",
+                "Chiens",
+                "Chats",
+                "Felis catus (species)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280330",
+            "title": "Tumors in domestic animals",
+            "creator": "Donald J. Meuten",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781119903109",
+                "1119903106",
+                "9781119903086",
+                "1119903084"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Tumors in animals",
+                "Tumeurs chez les animaux"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280416",
+            "title": "Collaborative emergency medicine for veterinary technicians",
+            "creator": "Simone Conwell",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394293995",
+                "1394293992",
+                "9781394293988",
+                "1394293984",
+                "9781394294008",
+                "139429400X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary critical care",
+                "Veterinary emergencies",
+                "Veterinary emergencies Management",
+                "Soins intensifs en médecine vétérinaire",
+                "Urgences en médecine vétérinaire",
+                "Urgences en médecine vétérinaire Gestion"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586280511",
+            "title": "Crop improvement with artificial intelligence : methods and applications",
+            "creator": "Sadhana Singh",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394330478",
+                "1394330472",
+                "9781394330461",
+                "1394330464",
+                "9781394330485",
+                "1394330480"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Crop improvement",
+                "Artificial intelligence Agricultural applications",
+                "Cultures Amélioration",
+                "Intelligence artificielle Applications agricoles",
+                "Crop Science",
+                "Agronomy",
+                "Agriculture",
+                "TECHNOLOGY & ENGINEERING",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1584702344",
+            "title": "Cities and agriculture",
+            "creator": "Gwenn Pulliat",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "ISTE Ltd ; John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394452125",
+                "1394452128"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Urban agriculture",
+                "Sustainable agriculture",
+                "Agriculture durable",
+                "sustainable agriculture (discipline)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1599704195",
+            "title": "Tropical veterinary toxicology",
+            "creator": "Mohd Hezmee Mohd Noor",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394365555",
+                "1394365551",
+                "9781394365548",
+                "1394365543"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary toxicology Tropics",
                 "Veterinary medicine",
-                "Chiens Maladies",
+                "Toxicologie vétérinaire Régions tropicales",
                 "Médecine vétérinaire",
                 "veterinary medicine",
-                "Cynology",
-                "Veterinary Medicine and Science",
-                "Health Sciences"
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Veterinary toxicology",
+                "Veterinary tropical medicine"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1096622051",
-            "title": "Soil Erosion Studies",
-            "creator": "",
-            "date": "19uu",
+            "oclcNumber": "1618881066",
+            "title": "Fungicides and antifungals : antimycotics in agriculture and medicine",
+            "creator": "Clemens Lamberth",
+            "date": "2027",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "InTech",
+            "publisher": "Wiley-VCH",
             "isbns": [
-                "9533077107",
-                "9789533077109"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096619988",
-            "title": "Insights from Veterinary Medicine",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535110055",
-                "9789535110057"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096619611",
-            "title": "Herbicides and Environment",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9533074760",
-                "9789533074764"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1545135806",
-            "title": "Approches interdisciplinaires en santé animale : Dialogue entre sciences sociales et vétérinaires",
-            "creator": "Christian Ducrot",
-            "date": "2024",
-            "language": "fre",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editions Quae",
-            "isbns": [
-                "9782759239733",
-                "275923973X"
+                "9783527851386",
+                "3527851380"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Wild animals as pets",
-                "Wildlife art",
-                "Animaux sauvages (Animaux familiers)",
-                "Art animalier"
+                "Fungicides",
+                "Fongicides",
+                "fungicide",
+                "Organic",
+                "Industrial & Technical",
+                "Chemistry",
+                "SCIENCE"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1325916187",
-            "title": "Primates",
-            "creator": "Mark Burke",
-            "date": "2018",
+            "oclcNumber": "1587458911",
+            "title": "Next-generation fertilizers for sustainable agricultural practices and food security",
+            "creator": "Fahad Shah",
+            "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "InTech",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9781789232165",
-                "1789232163",
-                "9781789232172",
-                "1789232171",
-                "9781838812522",
-                "1838812520"
+                "9781394383375",
+                "1394383371",
+                "9781394383351",
+                "1394383355",
+                "9781394383368",
+                "1394383363"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Primates Diseases Epidemiology",
-                "Primates Maladies Épidémiologie",
-                "Life Sciences",
-                "Animal Biology",
-                "Agricultural and Biological Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1147276007",
-            "title": "Selling the Sea, Fishing for Power: A study of conflict over marine tenure in Kei Islands, Eastern Indonesia",
-            "creator": "Dedi Supriadi Adhuri",
-            "date": "2013",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "ANU Press",
-            "isbns": [
-                "9781922144829",
-                "1922144827",
-                "1922144835",
-                "9781922144836"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Fishery management",
-                "Marine resources Indonesia",
-                "Fishery management Indonesia",
-                "Economics",
-                "Pêches Gestion",
-                "Ressources marines Indonésie",
-                "Pêches Gestion Indonésie",
-                "Économie politique",
-                "economics",
-                "Fisheries & related industries",
-                "Business & Economics / Industries / Food Industry",
-                "Marine resources",
-                "Indonesia"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1325907702",
-            "title": "Brassica Germplasm - Characterization, Breeding and Utilization",
-            "creator": "Mohamed Ahmed El-Esawi",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789842418",
-                "1789842417",
-                "9781789842425",
-                "1789842425",
-                "9781838816001",
-                "1838816003"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Brassica Breeding",
-                "Life Sciences",
+                "Fertilizers Technological innovations",
+                "Sustainable agriculture",
+                "Engrais et amendements Innovations",
+                "Agriculture durable",
+                "sustainable agriculture (discipline)",
+                "Crop Science",
                 "Agronomy",
-                "Agricultural and Biological Sciences",
-                "Plant Genetics"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1154301972",
-            "title": "Understanding and Managing Emerald Ash Borer Impacts on Ash Forests",
-            "creator": "Randall Kolka",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038971658",
-                "3038971650",
-                "9783038971641",
-                "3038971642"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Emerald ash borer",
-                "Forest management",
-                "Agrile du frêne",
-                "Forêts Gestion"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1325859637",
-            "title": "Next Generation Plant Breeding",
-            "creator": "Yelda",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789239256",
-                "1789239257",
-                "9781789239263",
-                "1789239265",
-                "9781838815424",
-                "1838815422"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Plant breeding",
-                "Plantes Amélioration",
-                "Life Sciences",
-                "Agronomy",
-                "Agricultural and Biological Sciences",
-                "Plant Genetics"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1412620973",
-            "title": "Guide to the Naturalized and Invasive Plants of Eastern Africa",
-            "creator": "Arne Witt",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "CAB International",
-            "isbns": [
-                "9781789249552",
-                "1789249554"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439974752",
-            "title": "Global exposition of wildlife management",
-            "creator": "Gbolagade Akeem Lameed",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535154818",
-                "9789535154815",
-                "9535130269",
-                "9789535130260"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Wildlife management"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096456768",
-            "title": "Déforestation dans le monde tropical",
-            "creator": "Simon Pomel",
-            "date": "1998",
-            "language": "fre",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Presses universitaires de Bordeaux",
-            "isbns": [
-                "9782867812187",
-                "2867812186",
-                "9791030003826"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439916149",
-            "title": "Soybean : The Basis of Yield, Biomass and Productivity",
-            "creator": "Minobu Kasai",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535148508",
-                "9789535148500",
-                "9535131184",
-                "9789535131182"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
                 "Agriculture",
-                "agriculture (discipline)",
-                "Life Sciences",
-                "Plant Biology",
-                "Agricultural and Biological Sciences",
-                "Agrology"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096884568",
-            "title": "Soybean and Health",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "953307535X",
-                "9789533075358"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439915838",
-            "title": "Sustainable Home Design by Applying Control Science",
-            "creator": "Kazutoshi Fujihira",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535136585",
-                "9789535136583"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sustainable horticulture",
-                "Horticulture durable",
-                "Life Sciences",
-                "Environmental Design",
-                "Sustainability",
-                "Environmental Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439898493",
-            "title": "Grape and Wine Biotechnology",
-            "creator": "Antonio Morata",
-            "date": "2016",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535154575",
-                "9789535154570",
-                "9535126938",
-                "9789535126935"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Grapes",
-                "Life Sciences",
-                "Horticulture",
-                "Agricultural and Biological Sciences",
-                "Viticulture"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439849709",
-            "title": "Wheat improvement, management and utilization",
-            "creator": "Ruth Wanyera",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535148281",
-                "9789535148289",
-                "9535131524",
-                "9789535131526"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Wheat",
-                "Life Sciences",
-                "Plant Biology",
-                "Food Technology",
-                "Agricultural and Biological Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1163816717",
-            "title": "Criticality of the Rare Earth Elements: Current and Future Sources and Recycling",
-            "creator": "Simon Jowitt",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038970187",
-                "3038970182"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Life cycle costing",
-                "Metals Recycling",
-                "Conservation of natural resources",
-                "Coût du cycle de vie",
-                "Métaux Recyclage",
-                "Conservation des ressources naturelles"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1605660713",
-            "title": "De la porcinocultura al aula : un programa de aprendizaje sostenible en la formación agropecuaria",
-            "creator": "Javier Francisco Casimiro Urcos",
-            "date": "2025",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Sophia Editions",
-            "isbns": [
-                "9781968794064",
-                "1968794069"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Swine industry Study and teaching Peru",
-                "Swine Breeding Peru",
-                "Agricultural education Peru",
-                "Sustainable agriculture Study and teaching Peru",
-                "Environmental management Study and teaching Peru",
-                "Porcs Industrie Étude et enseignement Pérou",
-                "Enseignement agricole Pérou",
-                "Agriculture durable Étude et enseignement Pérou",
-                "Environnement Gestion Étude et enseignement Pérou",
-                "Agricultural education",
-                "Environmental management Study and teaching",
-                "Sustainable agriculture Study and teaching",
-                "Swine Breeding",
-                "Peru"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1369662127",
-            "title": "Gender-Responsive Researchers Equipped for Agricultural Transformation  : Trainer's Manual for the Gender-Responsive Plant Breeding Course",
-            "creator": "Margaret Najjingo Mangheni",
-            "date": "2022",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "CAB International",
-            "isbns": [
-                "9781800620513",
-                "1800620519"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
+                "TECHNOLOGY & ENGINEERING",
+                "Fertilizers",
+                "Food security",
+                "Nanotechnology",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1096660858",
-            "title": "Fungal Pathogenicity",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535123939",
-                "9789535123934"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096653566",
-            "title": "Research in Organic Farming",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9533073810",
-                "9789533073811"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096904454",
-            "title": "Livestock Science",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535128647",
-                "9789535128649"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Livestock Research",
-                "Life Sciences",
-                "Animal Biology",
-                "Agricultural and Biological Sciences",
-                "Typology"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096652085",
-            "title": "Pesticides in the Modern World - Trends in Pesticides Analysis",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "953307437X",
-                "9789533074375"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "65640303",
-            "title": "Soil erosion and carbon dynamics",
-            "creator": "Eric Roose",
-            "date": "2006",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "CRC, Taylor & Francis",
-            "isbns": [
-                "0203491939",
-                "9780203491935",
-                "1566706882",
-                "9781566706889",
-                "1135460558",
-                "9781135460556",
-                "1280377402",
-                "9781280377402",
-                "9786610377404",
-                "6610377405",
-                "9780367577940",
-                "0367577941",
-                "9780429208768",
-                "0429208766",
-                "9781135460549",
-                "113546054X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soil erosion Congresses",
-                "Carbon cycle (Biogeochemistry) Congresses",
-                "Soils Carbon content Congresses",
-                "Sols Érosion Congrès",
-                "Cycle du carbone (Biogéochimie) Congrès",
-                "Sols Teneur en carbone Congrès",
-                "TECHNOLOGY & ENGINEERING Agriculture Agronomy Soil Science",
-                "Carbon cycle (Biogeochemistry)",
-                "Soil erosion",
-                "Soils Carbon content",
-                "Conference papers and proceedings"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "823739244",
-            "title": "Nature divided : land degradation in South Africa",
-            "creator": "Timm Hoffman",
-            "date": "2001",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "University of Cape Town Press",
-            "isbns": [
-                "9781920499358",
-                "1920499350",
-                "9781919895673",
-                "1919895671"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Land degradation South Africa",
-                "Soil erosion South Africa",
-                "Terres Dégradation Afrique du Sud",
-                "Sols Érosion Afrique du Sud",
-                "BUSINESS & ECONOMICS Environmental Economics",
-                "BUSINESS & ECONOMICS Green Business",
-                "NATURE Natural Resources",
-                "TECHNOLOGY & ENGINEERING Agriculture General",
-                "Land degradation",
-                "Soil erosion",
-                "South Africa"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096875527",
-            "title": "Soybean Physiology and Biochemistry",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9533075341",
-                "9789533075341"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1240530728",
-            "title": "Rice Crop - Current Developments",
-            "creator": "Zafar Hayat Khan",
-            "date": "2018",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781789236002",
-                "1789236002",
-                "1838814337",
-                "9781838814335",
-                "1789236010",
-                "9781789236019"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Rice Breeding",
-                "Rice Diseases and pests",
-                "Riz Maladies et fléaux",
-                "Life Sciences",
-                "Agronomy",
-                "Agricultural and Biological Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1240527928",
-            "title": "Climate Resilient Agriculture - Strategies and Perspectives",
-            "creator": "Arun K. Shanker",
-            "date": "2018",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9789535138952",
-                "9535138952"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1240524860",
-            "title": "Honey Analysis - New Advances and Challenges",
-            "creator": "Vagner de Alencar Arnaut de Toledo",
-            "date": "2020",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781789851199",
-                "178985119X"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1235843646",
-            "title": "Gestion durable des eaux et des sols au Maroc  : Valorisation des techniques traditionnelles méditerranéennes",
-            "creator": "Éric Roose",
-            "date": "2014",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IRD Éditions",
-            "isbns": [
-                "9782709917902",
-                "2709917904"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1240523698",
-            "title": "Forest Degradation Around the World",
-            "creator": "Mohd Nazip Suratman",
-            "date": "2020",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781789238334",
-                "1789238331"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1154229112",
-            "title": "Forest Soil Respiration under Climate Changing",
-            "creator": "Mirco Rodeghiero",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038971795",
-                "3038971790",
-                "9783038971788",
-                "3038971782"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Respiration",
-                "Forest soils",
-                "Sols forestiers"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1240517442",
-            "title": "Coffee - Production and Research",
-            "creator": "Dalyse Toledo Castanheira",
-            "date": "2020",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781838808846",
-                "1838808841"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096657485",
-            "title": "Agricultural Chemistry",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535110268",
-                "9789535110262"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1202546520",
-            "title": "Cotton Research",
-            "creator": "Ibrokhim Y. Abdurakhmonov",
-            "date": "2016",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1350318315",
-            "title": "Potato : From Incas to All Over the World",
-            "creator": "Mustafa Yildiz",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "1838813446",
-                "9781838813444",
-                "1789232554",
-                "9781789232554"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Agricultural productivity",
-                "Agriculture Productivité",
-                "Life Sciences",
-                "Plant Biology",
-                "Biotechnology",
-                "Agricultural and Biological Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1326183192",
-            "title": "Landscape Architecture - The Sense of Places, Models and Applications",
-            "creator": "Amjad Almusaed",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789237122",
-                "1789237122",
-                "9781789237139",
-                "1789237130",
-                "9781838812744",
-                "1838812741"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Landscape architecture Environmental aspects",
-                "Architecture du paysage Aspect de l'environnement",
-                "Life Sciences",
-                "Landscape Ecology",
-                "Ecology",
-                "Environmental Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1154201614",
-            "title": "Control of Communicable Diseases in Human and in Animal Populations: 70th Anniversary Year of the Birth of Professor Rick Speare (2 August 1947 - 5 June 2016)",
-            "creator": "Jorg Heukelbach",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038973157",
-                "3038973157",
-                "9783038973140",
-                "3038973149"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Veterinarians",
-                "Disease management",
-                "Disease Management",
-                "Vétérinaires",
-                "Gestion thérapeutique",
-                "veterinarians"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1235840474",
-            "title": "Grain Legumes",
-            "creator": "Aakash Kumar Goyal",
-            "date": "2016",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9789535127208",
-                "9535127209"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096888293",
-            "title": "Water Quality, Soil and Managing Irrigation of Crops",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535104268",
-                "9789535104261"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1326080527",
-            "title": "Ruminants - The Husbandry, Economic and Health Aspects",
-            "creator": "Muhammad Abubakar",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789230482",
-                "1789230489",
-                "9781789230499",
-                "1789230497",
-                "9781838813369",
-                "1838813365"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Animal biotechnology",
-                "Biotechnologie animale",
-                "Veterinary Medicine and Science",
-                "Animal Science",
-                "Health Sciences"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1096886353",
-            "title": "The Molecular Basis of Plant Genetic Diversity",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535101579",
-                "9789535101574"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1326006134",
-            "title": "National Parks - Management and Conservation",
-            "creator": "Mohd Nazip Suratman",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789231243",
-                "1789231248",
-                "9781789231250",
-                "1789231256",
-                "9781838814472",
-                "1838814477"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "National parks and reserves Management",
-                "Parcs nationaux Gestion",
-                "Engineering",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Environmental Conservation & Protection",
-                "Environmental Engineering"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1202542587",
-            "title": "Cassava",
-            "creator": "Viduranga Waisundara",
-            "date": "2018",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Cassava",
-                "Manioc",
-                "cassava (starch)",
-                "Life Sciences",
-                "Plant Biology",
-                "Agricultural and Biological Sciences",
-                "Plant Ecology"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1235836320",
-            "title": "Theriogenology",
-            "creator": "Rita Payan Carreira",
-            "date": "2017",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9789535134770",
-                "9535134779"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1410151303",
-            "title": "Der montierte Fluss Donaunarrative in Text, Film und Fotografie",
-            "creator": "Anton Holzer",
-            "date": "2023",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Franz Steiner Verlag",
-            "isbns": [
-                "9783515134590",
-                "351513459X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Antiques",
-                "Collectibles",
-                "Antiquités (Objets anciens)",
-                "Objets de collection",
-                "antiques (object genre)",
-                "collectibles",
-                "Antiques & collectables",
-                "Antiques & Collectibles"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1368419432",
-            "title": "The Age of the Soybean An Environmental History of Soy During the Great Acceleration",
-            "creator": "Claiton Marcio da Silva",
-            "date": "2022",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "The White Horse Press",
-            "isbns": [
-                "1912186659",
-                "9781912186655"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Conservation of the environment",
-                "Trees, wildflowers & plants",
-                "Humanities",
-                "Nature",
-                "Environmental Conservation & Protection",
-                "Plants",
-                "History"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1409693126",
-            "title": "Dogs, Past and Present: An Interdisciplinary Perspective",
-            "creator": "Ivana Fiore",
-            "date": "2023",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Archaeopress Publishing Ltd",
-            "isbns": [
-                "1803273550",
-                "9781803273556",
-                "9781803273549",
-                "1803273542"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Social sciences",
-                "Archaeology",
-                "Engineering",
-                "Technology",
-                "Agriculture",
-                "Domestic animals",
-                "Sciences sociales",
-                "Archéologie",
-                "Ingénierie",
-                "Technologie",
-                "Animaux domestiques",
-                "social sciences",
-                "archaeology",
-                "engineering",
-                "agriculture (discipline)",
-                "History",
-                "Art Pastoralism Dogs Burials Domestication Culture"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621657333",
-            "title": "Forest Sustainability : The History, the Challenge, the Promise",
-            "creator": "Floyd, Donald W.",
+            "oclcNumber": "1577391334",
+            "title": "Clostridial diseases of animals",
+            "creator": "Francisco Alejandro Uzal",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Forest History Society",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9780890300886",
-                "0890300887"
+                "9781394210176",
+                "1394210175",
+                "9781394210169",
+                "1394210167",
+                "1394210159",
+                "9781394210152"
             ],
             "newFormat": "eBook",
-            "subjects": ""
+            "subjects": [
+                "Clostridium diseases in animals",
+                "Clostridium",
+                "Infections à Clostridium chez les animaux"
+            ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1619917908",
-            "title": "Rabbit farming in the Middle Ages and beyond : a landscape history",
-            "creator": "David Gould",
+            "oclcNumber": "1577290064",
+            "title": "Blackwell's five-minute veterinary drug consult : canine and feline",
+            "creator": "Lauren R. Eichstadt Forsythe",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Liverpool University Press",
+            "publisher": "John Wiley & Sons Inc",
             "isbns": [
-                "9781807810474",
-                "9781807810467",
-                "180781047X",
-                "1807810461"
+                "9781394271719",
+                "1394271719",
+                "9781394271702",
+                "1394271700",
+                "9781394271726",
+                "1394271727",
+                "1394271697",
+                "9781394271696"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Livestock Great Britain History To 1500",
-                "Rabbit fur",
-                "Rabbit meat",
-                "Rabbits Great Britain History To 1500",
-                "Rabbits Breeding",
-                "Lapin (Viande)",
-                "Livestock History",
-                "Rabbits",
-                "Great Britain"
+                "Veterinary drugs",
+                "Veterinary pharmacology",
+                "Médicaments vétérinaires",
+                "Pharmacologie vétérinaire"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "55132225",
-            "title": "Perennials",
-            "creator": "",
-            "date": "2003, ©1996",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Covent Garden Books",
-            "isbns": [
-                "0681626690",
-                "9780681626690"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Perennials Handbooks, manuals, etc",
-                "Perennials Pictorial works",
-                "Plantes vivaces Guides, manuels, etc",
-                "Plantes vivaces Ouvrages illustrés",
-                "Perennials",
-                "handbooks",
-                "Handbooks and manuals",
-                "Illustrated works",
-                "Guides et manuels"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1159047067",
-            "title": "The nature of oaks : the rich ecology of our most essential native trees",
-            "creator": "Douglas W. Tallamy",
-            "date": "2021",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Timber Press",
-            "isbns": [
-                "9781643260440",
-                "1643260448"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Oak",
-                "Oak Ecology United States",
-                "Trees Ecology United States",
-                "Chêne",
-                "Chêne Écologie États-Unis",
-                "Arbres Écologie États-Unis",
-                "oak (wood)",
-                "GARDENING / Trees",
-                "NATURE / Ecosystems & Habitats / Forests & Rainforests",
-                "NATURE / Environmental Conservation & Protection",
-                "NATURE / Plants / Trees",
-                "NATURE / Trees & Forests",
-                "SCIENCE / Life Sciences / Ecology",
-                "Trees Ecology",
-                "Oak Ecology",
-                "United States",
-                "Nature / Plants - Trees"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1263756541",
-            "title": "Envisioning landscapes : the transformative environments of OJB",
-            "creator": "Peter Walker",
-            "date": "2021",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Monacelli, a Phaidon Company",
-            "isbns": [
-                "9781580935678",
-                "1580935672"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Burnett, James (Landscape architect) Themes, motives",
-                "Burnett, James (Landscape architect) Interviews",
-                "Office of James Burnett",
-                "Landscape architecture",
-                "Landscape gardening",
-                "Urban parks Pictorial works",
-                "Urban parks United States",
-                "Urban parks Landscape architecture United States",
-                "Architecture du paysage",
-                "Jardins Architecture",
-                "Parcs urbains Ouvrages illustrés",
-                "Parcs urbains États-Unis",
-                "Parcs urbains Architecture du paysage États-Unis",
-                "landscape gardening",
-                "landscape architecture (discipline)",
-                "Themes, motives",
-                "Urban parks",
-                "United States",
-                "interviews",
-                "Interviews",
-                "Pictorial works",
-                "Illustrated works",
-                "Ouvrages illustrés"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1583184077",
-            "title": "Fruits and Plains : The Horticultural Transformation of America",
-            "creator": "Philip J. Pauly",
-            "date": "2008",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Harvard University Press",
-            "isbns": [
-                "9780674276758",
-                "0674276752"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "HISTORY / United States / General",
-                "SCIENCE / History",
-                "SCIENCE / Life Sciences / General"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621542819",
-            "title": "Parametric landscape architecture planning and design",
-            "creator": "Yangyang Yuan",
+            "oclcNumber": "1577288743",
+            "title": "Disorders of the liver, exocrine pancreas, and gastrointestinal tract in dogs and cats",
+            "creator": "Harry Cridge",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9789819580118",
-                "9819580110"
+                "1394306709",
+                "9781394306718",
+                "1394306717",
+                "9781394306701",
+                "9781394306725",
+                "1394306725"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Landscape design",
-                "Aménagement paysager",
+                "Cats Diseases",
+                "Dogs Diseases",
+                "Gastrointestinal system Diseases",
+                "Liver Diseases",
+                "Pancreas Diseases",
+                "Chats Maladies",
+                "Chiens Maladies",
+                "Tractus gastro-intestinal Maladies",
+                "Foie Maladies",
+                "Pancréas Maladies",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1140383398",
-            "title": "Gender and green governance : the political economy of women's presence within and beyond community forestry",
-            "creator": "Bina Agarwal",
-            "date": "2013",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Oxford University Press",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Community forestry",
-                "Women in forestry",
-                "Women and the environment",
-                "Foresterie communautaire",
-                "Femmes en foresterie",
-                "Femmes et environnement"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1140380344",
-            "title": "The pesticide detox : towards a more sustainable agriculture",
-            "creator": "Jules N. Pretty",
-            "date": "2005",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Routledge (Publisher)",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Agricultural pests Biological control",
-                "Pesticides Environmental aspects",
-                "Ennemis des cultures Lutte biologique contre"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1140374399",
-            "title": "Climate and agriculture in the Pacific Islands : future perspectives",
-            "creator": "William Aalbersberg",
-            "date": "1993",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "University of the South Pacific. Institute of Pacific Studies",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Climatic changes Oceania",
-                "Crops and climate Oceania",
-                "Climat Changements Océanie",
-                "Cultures et climat Océanie",
-                "Climatic changes",
-                "Crops and climate",
-                "Oceania"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1140355694",
-            "title": "Climate variability, climate change, and fisheries",
-            "creator": "Michael H. Glantz",
-            "date": "2005",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Cambridge University Press",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Fisheries Climatic factors",
-                "Climatic changes",
-                "Pêches Facteurs climatiques",
-                "Climat Changements",
-                "climate change"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1140352507",
-            "title": "Saving the seed : genetic diversity and European agriculture",
-            "creator": "Renée Vellvé",
-            "date": "2009",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Routledge (Publisher)",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Crops Germplasm resources Europe",
-                "Gene banks, Plant Europe",
-                "Germplasm resources conservation",
-                "Cultures Ressources génétiques Europe",
-                "Banques de gènes végétaux Europe",
-                "Conservation des ressources génétiques",
-                "Crops Germplasm resources",
-                "Gene banks, Plant",
-                "Europe"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621519884",
-            "title": "Natural regeneration dynamics of forests after fires in the Kostanay Region : assessment of the natural regeneration dynamics of forests after fires",
-            "creator": "Zhanar Ozgeldinova",
+            "oclcNumber": "1565284950",
+            "title": "Handbook of canine exercise therapy",
+            "creator": "Jennifer A. Repac",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9783032196446",
-                "3032196442"
+                "1394171986",
+                "9781394171989"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Forest regeneration Kazakhstan",
-                "Forest fires Environmental aspects Kazakhstan",
-                "Geography",
-                "Soil science",
-                "Environmental management",
-                "Géographie",
-                "Pédologie",
-                "Environnement Gestion",
-                "soil science",
-                "environmental control",
+                "Veterinary physical therapy Vocational guidance Handbooks, manuals, etc",
+                "Dogs Exercise Handbooks, manuals, etc",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Dogs Exercise",
+                "Electronic books",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1603022793",
+            "title": "Veterinary nursing strategy",
+            "creator": "Crystal Schaeffer",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394330904",
+                "1394330901",
+                "9781394330874",
+                "1394330871"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary nursing",
+                "Soins infirmiers en médecine vétérinaire",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "900409233",
-            "title": "Shifting cultivation and environmental change : indigenous people, agriculture and forest conservation",
-            "creator": "Malcolm Cairns",
-            "date": "2015",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Routledge",
-            "isbns": [
-                "9781317750192",
-                "1317750195",
-                "9781317750185",
-                "1317750187",
-                "9781317750178",
-                "1317750179",
-                "9781315796321",
-                "1315796325"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Agriculture Environmental aspects",
-                "Forests and forestry Environmental aspects",
-                "Forest conservation",
-                "Indigenous peoples",
-                "Agriculture Aspect de l'environnement",
-                "Forêts Conservation",
-                "TECHNOLOGY & ENGINEERING Agriculture General",
-                "BUSINESS & ECONOMICS Real Estate General"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621641025",
-            "title": "Beyond Income Subjective Well-Being and Rural Transformation in Asia",
-            "creator": "Wanglin Ma",
+            "oclcNumber": "1589862457",
+            "title": "Practical guide to adding livestock to your veterinary practice",
+            "creator": "Michelle Plotzke Buckley",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9789819249572",
-                "9819249570"
+                "9781394286515",
+                "1394286511",
+                "9781394286508",
+                "1394286503",
+                "9781394286492",
+                "139428649X"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621634276",
-            "title": "Behavioural Interventions and Agricultural Innovation : Evidence-Based Strategies to Drive Technology Adoption",
-            "creator": "Julius J. Okello",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032310668",
-                "3032310660"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621632448",
-            "title": "Mangrove Rice Farming : Lessons in Sustainability and Climate Change Adaptation from Guiné Bissau",
-            "creator": "Franco Tesio",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032341358",
-                "3032341353"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1352978915",
-            "title": "Media kedokteran hewan",
-            "creator": "",
-            "date": "1990",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Faculty of Veterinary Medicine, Universitas Airlangga",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Veterinary medicine Periodicals",
-                "Médecine vétérinaire Périodiques",
-                "Veterinaria Publicaciones periódicas",
                 "Veterinary medicine",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "85447408",
-            "title": "Czech journal of animal science = Zivočišná výroba",
-            "creator": "Ústav zemědělských a potravinářských informací.",
-            "date": "1998",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Česká akademie zemědělských věd",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Animal culture Periodicals",
-                "Élevage Périodiques",
-                "Animal culture",
-                "Veeteelt",
-                "Periodical",
-                "periodicals",
-                "Periodicals",
-                "Périodiques"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1439960331",
-            "title": "Ukrainian journal of forest and wood science = Український журнал лісівніцтва та деревинознавства",
-            "creator": "Національний університет біоресурсів і природокористування України",
-            "date": "2019",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Національний університет біоресурсів і природокористування України",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Forests and forestry Periodicals",
-                "Ecology Periodicals",
-                "Ecology",
-                "Forests and forestry",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1621699394",
-            "title": "Soil profiles : with photos by Roy Simonson",
-            "creator": "Alfred E. Hartemink",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032301666",
-                "3032301661"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Simonson, Roy W",
-                "Soil profiles",
-                "Profils pédologiques",
-                "soil profiles (orthographic projections)",
+                "Animals Diseases",
+                "Médecine vétérinaire",
+                "Animaux Maladies",
+                "veterinary medicine",
+                "Food Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Livestock Diseases",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1620781576",
-            "title": "Behavioural interventions and agricultural innovation : evidence-based strategies to drive technology adoption",
-            "creator": "Julius Okello",
+            "oclcNumber": "1572162846",
+            "title": "Harvesting data : blockchain, AI and advanced innovations in agriculture",
+            "creator": "",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
             "isbns": [
-                "9783032310668",
-                "3032310660"
+                "9781394310630",
+                "1394310633",
+                "9781394310623",
+                "1394310625",
+                "9781394310616",
+                "1394310617"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Agricultural innovations"
+                "Artificial intelligence Agricultural applications",
+                "Intelligence artificielle Applications agricoles",
+                "Intelligence (AI) & Semantics",
+                "COMPUTERS",
+                "Agricultural innovations",
+                "Blockchains (Databases)",
+                "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1620212197",
-            "title": "Mangrove rice farming : lessons in sustainability and climate change adaptation from Guiné Bissau",
-            "creator": "Franco Tesio",
+            "oclcNumber": "1572115305",
+            "title": "Sustainable Agriculture Production Using Blockchain Technology",
+            "creator": "Rekh Ram Janghel",
+            "date": "2025",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Incorporated",
+            "isbns": [
+                "1394248717",
+                "9781394248711",
+                "1394248695",
+                "9781394248698"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture",
+                "Blockchains (Databases)",
+                "Agriculture durable",
+                "Chaînes de blocs",
+                "sustainable agriculture (discipline)",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1621250624",
+            "title": "Shelter behavior medicine of the dog and cat",
+            "creator": "Wailani Sung",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394291243",
+                "1394291248",
+                "9781394291236",
+                "139429123X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Animal shelters",
+                "Animal behavior",
+                "Abris pour animaux",
+                "animal shelters (welfare buildings)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1621250759",
+            "title": "Recruiting, onboarding, and training in veterinary medicine",
+            "creator": "Jenny Matthews",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394379101",
+                "1394379102",
+                "9781394379095",
+                "1394379099"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine Vocational guidance",
+                "Veterinary care teams Training of",
+                "Veterinary services Administration",
+                "Services vétérinaires Administration"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1586879162",
+            "title": "Managing stress in veterinary medicine",
+            "creator": "Allison Johanson",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9783032341358",
-                "3032341353"
+                "9781394332007",
+                "1394332009",
+                "9781394331987",
+                "1394331983"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Rice farming Guinea-Bissau",
-                "Mangrove ecology Guinea-Bissau",
-                "Mangrove swamps Guinea-Bissau",
-                "Riziculture Guinée-Bissau",
-                "Écologie des mangroves Guinée-Bissau",
-                "Mangroves Guinée-Bissau"
+                "Veterinarians Job stress",
+                "Stress management",
+                "Veterinary care teams Job stress",
+                "Burn out (Psychology) Prevention",
+                "Resilience (Personality trait)",
+                "Vétérinaires Stress dû au travail",
+                "Gestion du stress",
+                "Résilience (Trait de personnalité)",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Veterinarians",
+                "Veterinary care teams",
+                "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1619708647",
-            "title": "Applied Research in Field Crop Pathology for Indiana, 2019",
-            "creator": "Darcy E. P. Telenko",
+            "oclcNumber": "1604293852",
+            "title": "Canine osteoarthritis and chronic pain : practical approach to diagnosis and management",
+            "creator": "Kristin Kirkby Shaw",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394283224",
+                "1394283229",
+                "9781394283217",
+                "1394283210",
+                "9781394283231",
+                "1394283237"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Dogs Diseases Treatment",
+                "Arthritis in animals Treatment",
+                "Osteoarthritis Treatment",
+                "Chiens Maladies Traitement",
+                "Arthrite chez les animaux Traitement"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1609922826",
+            "title": "Diagnostic imaging of zoo and wild mammals",
+            "creator": "Michael J. Adkesson",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781119859758",
+                "1119859751",
+                "9781119859772",
+                "1119859778"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary radiography",
+                "Radiographie vétérinaire"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1610963464",
+            "title": "AI-driven predictive analytics for crop health management",
+            "creator": "Sachi Nandan Mohanty",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
+            "isbns": [
+                "9781394384488",
+                "1394384483",
+                "9781394384471",
+                "1394384475",
+                "9781394384464",
+                "1394384467"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Artificial intelligence Agricultural applications",
+                "Intelligence artificielle Applications agricoles",
+                "Agricultural informatics",
+                "Plants, Protection of"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1610531305",
+            "title": "Equine clinical pharmacology and therapeutics",
+            "creator": "Joseph Bertone",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley &  Sons, Inc.",
+            "isbns": [
+                "9781119064794",
+                "1119064791",
+                "9781119064725",
+                "1119064724",
+                "9781119064732",
+                "1119064732"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Horses Diseases Treatment",
+                "Horses Effect of drugs on",
+                "Veterinary pharmacology",
+                "Chevaux Maladies Traitement",
+                "Chevaux Effets des médicaments sur",
+                "Pharmacologie vétérinaire"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1620483236",
+            "title": "Canine and feline nutrition for veterinary nurses",
+            "creator": "Nicola Lakeman",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394251674",
+                "139425167X",
+                "9781394251698",
+                "1394251696"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Dogs Nutrition",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1573779964",
+            "title": "Practical canine and feline oncology",
+            "creator": "Vanessa L. Rizzo",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394266272",
+                "1394266278",
+                "139426626X",
+                "9781394266258",
+                "1394266251",
+                "9781394266265"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary oncology",
+                "Dogs Diseases",
+                "Cats Diseases",
+                "Cancérologie vétérinaire",
+                "Chiens Maladies",
+                "Chats Maladies",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Cancer in animals",
+                "Cats Diseases Treatment",
+                "Dogs Diseases Treatment",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1587406663",
+            "title": "Climate smart agriculture",
+            "creator": "Anitha Velu",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
+            "isbns": [
+                "9781394336357",
+                "1394336357",
+                "9781394336364",
+                "1394336365",
+                "9781394336340",
+                "1394336349"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture",
+                "Crops and climate",
+                "Cultures et climat",
+                "Agriculture durable",
+                "sustainable agriculture (discipline)",
+                "Life Sciences",
+                "SCIENCE",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1587430484",
+            "title": "Small animal technician's guide to the intensive care unit",
+            "creator": "Rebecca J. Roesler",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394343805",
+                "1394343809",
+                "9781394343782",
+                "1394343787",
+                "1394343795",
+                "9781394343799"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary critical care",
+                "Pet medicine",
+                "Soins intensifs en médecine vétérinaire",
+                "Médecine des animaux familiers",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1587399402",
+            "title": "Modern crop protection compounds",
+            "creator": "Peter Jeschke",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527843879",
+                "3527843876"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Plants, Protection of",
+                "Pesticides",
+                "Plantes Protection",
+                "pesticide"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1587402568",
+            "title": "Zoo and wild mammal formulary",
+            "creator": "Alicia Hahn",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394353996",
+                "1394353995",
+                "9781394353972",
+                "1394353979"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary drugs",
+                "Mammals",
+                "Zoo animals Diseases Chemotherapy",
+                "Médicaments vétérinaires",
+                "Mammifères",
+                "Animaux de jardin zoologique Maladies Chimiothérapie",
+                "Mammalia (class)",
+                "Veterinary prescriptions"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1587401586",
+            "title": "Soybeans : processing techniques and food valorization",
+            "creator": "Rai Muhammad Amir",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394320370",
+                "139432037X",
+                "9781394320387",
+                "1394320388",
+                "9781394320363",
+                "1394320361"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Soybean",
+                "Soybean Biotechnology",
+                "Soja",
+                "Soja Biotechnologie",
+                "Soybean industry",
+                "Soybean products"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1573180939",
+            "title": "Brand building for veterinary professionals",
+            "creator": "Rhonda Bell",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394284566",
+                "139428456X",
+                "9781394284573",
+                "1394284578",
+                "9781394284580",
+                "1394284586"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine Practice",
+                "Veterinary services Marketing",
+                "Médecine vétérinaire Pratique"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1573180141",
+            "title": "Simulated approach to veterinary communication",
+            "creator": "Ryane E. Englar",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394407880",
+                "1394407882",
+                "9781394407903",
+                "1394407904",
+                "9781394407897",
+                "1394407890"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine",
+                "Médecine vétérinaire",
+                "veterinary medicine",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Veterinarian and client",
+                "Veterinary medicine Study and teaching",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1573184442",
+            "title": "Precision irrigation for agriculture : integrating machine learning and optimal control strategies",
+            "creator": "Bernard Twum Agyeman",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394288533",
+                "1394288530",
+                "9781394288540",
+                "1394288549",
+                "9781394288557",
+                "1394288557"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Irrigation farming Data processing",
+                "Machine learning",
+                "Precision farming",
+                "Sustainable agriculture",
+                "Apprentissage automatique",
+                "Agriculture durable",
+                "sustainable agriculture (discipline)",
+                "Crop Science",
+                "Agronomy",
+                "Agriculture",
+                "TECHNOLOGY & ENGINEERING",
+                "Electronic books",
+                "Agricultural Engineering",
+                "Water Resource Management",
+                "Artificial Intelligence"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1592604014",
+            "title": "Veterinary travel medicine",
+            "creator": "Rhonda Marcia Brown",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons",
+            "isbns": [
+                "9781394313501",
+                "1394313500",
+                "9781394313525",
+                "1394313527"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine",
+                "Médecine vétérinaire",
+                "veterinary medicine",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1609391605",
+            "title": "Wellbeing for veterinarians and the veterinary team",
+            "creator": "Carrie Jurney",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394220748",
+                "139422074X",
+                "9781394220724",
+                "1394220723"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinarians Mental health",
+                "Vétérinaires Santé mentale",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Animal health technicians",
+                "Veterinarians",
+                "Electronic books",
+                "indexes (reference sources)",
+                "Indexes",
+                "Index"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1614875010",
+            "title": "Nanotechnology and microbiology for sustainable agriculture",
+            "creator": "Quang D. Nguyen",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781119808503",
+                "1119808502",
+                "9781119808527",
+                "1119808529"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture",
+                "Sustainable Agriculture",
+                "Agriculture",
+                "TECHNOLOGY & ENGINEERING"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1613068984",
+            "title": "Backyard chicken care for veterinary technicians and nurses",
+            "creator": "Sarah Meyer",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc",
+            "isbns": [
+                "9781394349470",
+                "1394349475",
+                "9781394349463",
+                "1394349467",
+                "9781394349456",
+                "1394349459"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Chickens",
+                "Chickens Care",
+                "Chickens Health",
+                "Chickens Pictorial works"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1612977503",
+            "title": "Canine and feline neurology : what's your diagnosis?",
+            "creator": "Simon R. Platt",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781119803157",
+                "1119803152",
+                "9781119803133",
+                "1119803136"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Cats Diseases Diagnosis",
+                "Dogs Diseases Diagnosis",
+                "Neurologic examination Veterinary service Handbooks, manuals, etc",
+                "Veterinary neurology",
+                "Neurologie vétérinaire",
+                "Small Animal",
+                "Veterinary Medicine",
+                "MEDICAL"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1612839749",
+            "title": "Geospatial intelligence for precision agriculture",
+            "creator": "Gurwinder Singh",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
+            "isbns": [
+                "9781394346622",
+                "139434662X",
+                "9781394346639",
+                "1394346638",
+                "9781394346615",
+                "1394346611"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Precision farming",
+                "Remote Sensing & Geographic Information Systems",
+                "TECHNOLOGY & ENGINEERING"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1618023765",
+            "title": "Earth observation for forest monitoring and climate action",
+            "creator": "Kumar, Pavan",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394416561",
+                "1394416563",
+                "9781394416578",
+                "1394416571",
+                "9781394416554",
+                "1394416555"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Forests and forestry Remote sensing",
+                "Global environmental change"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1581938162",
+            "title": "Transgenic Crops : Advancements and Challenges",
+            "creator": "Sajid Fiaz",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Incorporated",
+            "isbns": [
+                "1394373643",
+                "9781394373642",
+                "1394373627",
+                "9781394373628"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Transgenic plants",
+                "Plant biotechnology",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1621738130",
+            "title": "Beyond private practice : veterinary careers and pathways",
+            "creator": "Valerie E. Ragan",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394251735",
+                "1394251734"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinarians Vocational guidance",
+                "Vétérinaires Orientation professionnelle",
+                "Management & Leadership",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Nursing",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1593290398",
+            "title": "Veterinary nursing guide to monitoring critical patients : the rule of 20",
+            "creator": "Melissa Evans",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781394351282",
+                "1394351283",
+                "9781394351305",
+                "1394351305"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary nursing",
+                "Veterinary critical care",
+                "Patient monitoring",
+                "Soins infirmiers en médecine vétérinaire",
+                "Soins intensifs en médecine vétérinaire",
+                "Monitorage (Soins hospitaliers)",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1570691980",
+            "title": "Leadership and business for veterinary professionals",
+            "creator": "Elizabeth Stark",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "1394325347",
+                "9781394325351",
+                "1394325355",
+                "1394325363",
+                "9781394325368",
+                "9781394325344"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine Management",
+                "Veterinary medicine Economic aspects",
+                "Services vétérinaires Administration",
+                "Médecine vétérinaire Gestion",
+                "Médecine vétérinaire Aspect économique",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1570619265",
+            "title": "Small ruminant theriogenology",
+            "creator": "A. Tibary",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394309832",
+                "139430983X",
+                "1394309813",
+                "9781394309825",
+                "1394309821",
+                "9781394309818"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Theriogenology",
+                "Sheep Generative organs Diseases",
+                "Goats Generative organs Diseases",
+                "Thériogénologie",
+                "Moutons Organes génitaux Maladies",
+                "Chèvres Organes génitaux Maladies",
+                "Food Animal",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1619443610",
+            "title": "Mentorship in veterinary medicine",
+            "creator": "Dani Rabwin",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394335398",
+                "1394335393",
+                "9781394335411",
+                "1394335415"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Mentoring in medicine",
+                "Veterinary medicine Vocational guidance",
+                "Mentorat en médecine",
+                "Veterinary Medicine",
+                "MEDICAL"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1591555986",
+            "title": "Building trust in veterinary practice",
+            "creator": "Ryan Barba",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394424269",
+                "1394424264",
+                "9781394424245",
+                "1394424248"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Veterinary medicine",
+                "Médecine vétérinaire",
+                "veterinary medicine",
+                "Veterinary Medicine",
+                "MEDICAL",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1591246599",
+            "title": "Ecologization and digitalization of agriculture : convergence or opposition?",
+            "creator": "Eléonore Schnebelin",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "ISTE, Ltd. ; John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394454570",
+                "1394454570",
+                "9781394454563",
+                "1394454562",
+                "9781394454556",
+                "1394454554"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Agricultural innovations",
+                "Organic farming",
+                "Agriculture biologique",
+                "Agriculture",
+                "TECHNOLOGY & ENGINEERING"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1591215808",
+            "title": "Agricultural supply chain using federated learning",
+            "creator": "Abhishek Kumar",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
+            "isbns": [
+                "9781394461295",
+                "1394461291",
+                "9781394461271",
+                "1394461275",
+                "9781394461288",
+                "1394461283"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Agriculture Data processing",
+                "Agriculture Informatique",
+                "Agricultural innovations",
+                "Artificial intelligence Agricultural applications",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1613425269",
+            "title": "Animal and agricultural waste biomass and their derived biocomposites",
+            "creator": "Sathish Kumar Palaniappan",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Woodhead Publishing",
+            "isbns": [
+                "9780443438790",
+                "044343879X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Agricultural wastes",
+                "Biomass energy",
+                "Sustainable agriculture",
+                "Déchets agricoles",
+                "Agriculture durable",
+                "sustainable agriculture (discipline)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1629071196",
+            "title": "Voices for Change",
+            "creator": "Tob Butler",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
             "publisher": "",
             "isbns": [
-                "9781626713574",
-                "162671357X"
+                "9781806551774",
+                "1806551772"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Agriculture Indiana",
-                "Plant diseases Indiana",
-                "Plantes Maladies et fléaux Indiana",
-                "Agriculture",
-                "Plant diseases",
-                "Indiana",
-                "Electronic books"
+                "Environmentalism Great Britain History 20th century",
+                "Activism Great Britain History 20th century"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1611485879",
-            "title": "The Great Horse Flu : A Forgotten Contagion and the Fate of Reconstruction America",
-            "creator": "Thomas G. Andrews",
+            "oclcNumber": "1545540743",
+            "title": "Burkinabe Bounty",
+            "creator": "Iara Lee",
+            "date": "2018",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "[publisher not identified]",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Agricultural ecology",
+                "Wetlands Africa",
+                "Agricultural systems Africa",
+                "Wetland agriculture Africa",
+                "Écologie agricole",
+                "Zones humides Afrique",
+                "Systèmes agricoles Afrique",
+                "Agriculture des zones humides Afrique",
+                "Agricultural systems",
+                "Wetland agriculture",
+                "Wetlands",
+                "Africa",
+                "Documentary films"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "899365736",
+            "title": "Acta Universitatis Sapientiae. Agriculture and environment",
+            "creator": "Sapientia Hungarian University of Transylvania",
+            "date": "2009",
+            "language": "eng",
+            "generalFormat": "Jrnl",
+            "specificFormat": "Digital",
+            "publisher": "Sapientia Hungarian University of Transylvania, Scientia Publishing House De Gruyter Open",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
+            "subjects": [
+                "Agriculture Periodicals",
+                "Agriculture Environmental aspects Periodicals",
+                "Applied ecology Periodicals",
+                "Environmental sciences Periodicals",
+                "Agriculture",
+                "Agriculture Environmental aspects",
+                "Applied ecology",
+                "Environmental sciences",
+                "Electronic journals",
+                "Periodicals"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "985055212",
+            "title": "Agricultural science and technology",
+            "creator": "Trakiĭski universitet Agraren fakultet",
+            "date": "2009",
+            "language": "eng",
+            "generalFormat": "Jrnl",
+            "specificFormat": "Digital",
+            "publisher": "Faculty of Agriculture, Trakia University",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
+            "subjects": [
+                "Agriculture Periodicals",
+                "Agriculture",
+                "Electronic journals",
+                "Periodicals",
+                "Agriculture - General"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1614031635",
+            "title": "Spies and Other Pigeons : Hospitality and Hostility in Multispecies Pakistan",
+            "creator": "Muhammad A. Kavesh",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "The University of North Carolina Press",
+            "publisher": "University of Washington Press",
             "isbns": [
-                "9781469698458",
-                "9781469698465",
-                "1469698455",
-                "1469698463"
+                "9780295754987",
+                "0295754982"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Equine influenza United States History 19th century",
-                "Horses Diseases Political aspects United States",
-                "Reconstruction (U.S. history, 1865-1877)",
-                "Equine influenza History 19th century",
-                "Grippe équine Histoire 19e siècle",
-                "Chevaux Maladies Aspect politique États-Unis",
-                "19th Century",
-                "Veterinary Medicine",
-                "MEDICAL",
-                "Horses",
+                "Homing pigeons Pakistan Punjab",
+                "Racing pigeons Pakistan Punjab",
+                "Human-animal relationships Social aspects",
+                "Hospitality Pakistan Punjab",
+                "Pigeons voyageurs Pākistān Pendjab",
+                "Hospitalité Pākistān Pendjab",
+                "Birds",
                 "Animals",
                 "NATURE",
-                "Disease & Health Issues",
+                "Cultural",
+                "Anthropology",
                 "SOCIAL SCIENCE",
-                "United States",
-                "HISTORY",
-                "Equine influenza",
-                "History",
-                "1800-1899"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1005818514",
-            "title": "Jurnal hama dan penyakit tumbuhan tropika",
-            "creator": "Universitas Lampung Jurusan Proteksi Tanaman",
-            "date": "2001",
-            "language": "ind",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Department of Plant Protection, Faculty of Agriculture, Universitas Lampung in collaboration with Entomological Society of Indonesia (PEI), Indonesian Phytopathological Society (PFI)",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Plant diseases Tropics Periodicals",
-                "Plant diseases",
-                "Tropics",
-                "Electronic journals",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "647226189",
-            "title": "The Iraqi journal of agricultural science",
-            "creator": "Jāmiʻat Baghdād. College of Agriculture, Abu Ghraib",
-            "date": "1966",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "College of Agriculture, University of Baghdad",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Agriculture Iraq Periodicals",
-                "Agriculture Irak Périodiques",
-                "Agriculture",
-                "Iraq",
-                "Periodical",
-                "periodicals",
-                "Periodicals",
-                "Périodiques"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1058096973",
-            "title": "Bartin Orman Fakültesi dergisi",
-            "creator": "Zonguldak Karaelmas Üniversitesi Bartın Orman Fakültesi",
-            "date": "2001",
-            "language": "tur",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Bartin Üniversitesi Orman Fakültesi Adina",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Forests and forestry Periodicals",
-                "Forests and forestry Turkey Periodicals",
-                "Forests and forestry",
-                "Turkey",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1116917893",
-            "title": "Mljekarstvo",
-            "creator": "",
-            "date": "2001",
-            "language": "hrv",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Izdavac̈ki zavod Jugoslavenske akademije",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Dairying",
-                "Industrie laitière",
-                "Periodical"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1076449276",
-            "title": "Revista cubana de ciencias forestales",
-            "creator": "",
-            "date": "2013",
-            "language": "spa",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Revista cubana de ciencias forestales",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Forests and forestry Research",
-                "Electronic journals",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "60387069",
-            "title": "Pesquisa veterinária brasileira",
-            "creator": "Colégio Brasileiro de Patologia Animal",
-            "date": "1981",
-            "language": "por",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Colégio Brasileiro de Patologia Animal",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Veterinary medicine Periodicals",
-                "Veterinary medicine Brazil Periodicals",
-                "Médecine vétérinaire Périodiques",
-                "Médecine vétérinaire Brésil Périodiques",
-                "Veterinary medicine",
-                "Brazil",
-                "Periodicals",
-                "dierpathologie",
-                "animal pathology",
-                "diergezondheid",
-                "animal health",
-                "ziektebestrijding",
-                "disease control",
-                "veeartsenijkunde",
-                "veterinary medicine",
-                "diergeneeskunde",
-                "veterinary science",
-                "dierziektepreventie",
-                "animal disease prevention",
-                "Veterinary Science (General)",
-                "Diergeneeskunde (algemeen)"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1619319605",
-            "title": "Rural innovation ecosystems and agricultural transition : empirical insights, theoretical approaches and governance challenges",
-            "creator": "Gianluca Brunori",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Palgrave Macmillan",
-            "isbns": [
-                "9783032331571",
-                "3032331579"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Agricultural innovations",
-                "Agriculture Technology transfer",
-                "Rural development",
-                "Agriculture Transfert de technologie",
-                "Développement rural",
-                "rural development",
+                "Punjab (Pakistan) Social life and customs",
+                "Pakistan Foreign relations India",
+                "India Foreign relations Pakistan",
+                "Pendjab (Pākistān) Mœurs et coutumes",
+                "Pākistān Relations extérieures Inde",
+                "Inde Relations extérieures Pākistān",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1619116334",
-            "title": "Fisheries sustainability in the EU : intersections of competitiveness, policy, and food security",
-            "creator": "Mohd Alsaleh",
-            "date": "2027",
+            "oclcNumber": "17359508",
+            "title": "Frozen fish; improved quality and packing as a way to improved marketing and consumption. Project no. 325",
+            "creator": "European Productivity Agency",
+            "date": "[1956]",
             "language": "eng",
             "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9789819244966",
-                "981924496X"
-            ],
-            "newFormat": "eBook",
+            "specificFormat": "PrintBook",
+            "publisher": "",
+            "isbns": "",
+            "newFormat": "Print Book",
             "subjects": [
-                "Sustainable fisheries European Union countries",
-                "Fishery policy European Union countries",
-                "Pêches durables Pays de l'Union européenne",
-                "Pêches Politique gouvernementale Pays de l'Union européenne"
+                "Frozen fish",
+                "Poisson congelé",
+                "FISHERIES"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1613424011",
-            "title": "Artificial intelligence in livestock omics : applications, challenges, and future perspectives",
-            "creator": "Navid Ghavi Hossein-Zadeh",
+            "oclcNumber": "4362537",
+            "title": "Making and feeding of silage. Project no. 307",
+            "creator": "European Productivity Agency",
+            "date": "[1955?]",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Silage",
+                "Feeds",
+                "Animal Feed",
+                "Aliments pour animaux"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "21062678",
+            "title": "The written word in agricultural advisory work",
+            "creator": "European Productivity Agency",
+            "date": "1956",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "European Productivity Agency",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Report writing",
+                "Agricultural education",
+                "Rapports Rédaction",
+                "Enseignement agricole"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "4545280",
+            "title": "Begonia portraits",
+            "creator": "Alice M. Clark",
+            "date": "1977",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Cymac Lithographers",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Begonias",
+                "Gardening",
+                "Bégonias",
+                "Jardinage",
+                "gardening"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1606491619",
+            "title": "Alternatives to antibiotics for sustainable aquaculture",
+            "creator": "Baskaralingam Vaseeharan",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
             "publisher": "Academic Press",
             "isbns": [
-                "9780443456640",
-                "044345664X"
+                "9780443403941",
+                "0443403945"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Artificial intelligence Agricultural applications",
-                "Livestock Technological innovations",
-                "Intelligence artificielle Applications agricoles"
+                "Antibiotics in aquaculture",
+                "Sustainable aquaculture",
+                "Aquaculture durable"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "1596675657",
-            "title": "Q is for garden : tending the histories of queer cultivation",
-            "creator": "Jenny Chamarette",
+            "oclcNumber": "6439837",
+            "title": "Control of losses in young farm animals. Project no. 345",
+            "creator": "European Productivity Agency",
+            "date": "[1957]",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Veterinary medicine",
+                "Veterinary Medicine",
+                "Médecine vétérinaire",
+                "veterinary medicine",
+                "Conference proceedings",
+                "diergeneeskunde",
+                "veterinary science",
+                "jonge dieren",
+                "young animals",
+                "Veterinary Science (General)",
+                "Diergeneeskunde (algemeen)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1264771841",
+            "title": "General view of the agriculture of the East Riding of Yorkshire and the Ainsty of the city of York, with observations on the means of its improvement. By Isaac Leatham, of Barton near Malton, Yorkshire. Drawn up for the consideration of the Board of Agriculture and Internal Improvement",
+            "creator": "Isaac Leatham",
+            "date": "1794",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "printed by W. Bulmer and Co.",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": ""
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "30891425",
+            "title": "Color encyclopedia of garden plants and habitats",
+            "creator": "Fritz Köhlein",
+            "date": "©1994",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Timber Press",
+            "isbns": [
+                "0881922986",
+                "9780881922981"
+            ],
+            "newFormat": "Print Book",
+            "subjects": [
+                "Plants, Ornamental Encyclopedias",
+                "Plants, Ornamental Pictorial works",
+                "Gardening Encyclopedias",
+                "Gardening Pictorial works",
+                "Jardinage Encyclopédies",
+                "Jardinage Ouvrages illustrés",
+                "Gardening",
+                "Plants, Ornamental",
+                "Encyclopedias",
+                "Illustrated works"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "29388690",
+            "title": "Companion planting",
+            "creator": "Susan McClure",
+            "date": "©1994",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Rodale Press ; Distributed in the Book trade by St. Martin's Press",
+            "isbns": [
+                "0875966152",
+                "9780875966151",
+                "0875966160",
+                "9780875966168"
+            ],
+            "newFormat": "Print Book",
+            "subjects": [
+                "Companion planting",
+                "Companion crops",
+                "Plants, Useful",
+                "Organic gardening",
+                "Cultures associées",
+                "Plantes utiles",
+                "Jardinage biologique",
+                "organic gardening"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "54001458",
+            "title": "Garden plants of Japan",
+            "creator": "Ran Levy",
+            "date": "2004",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Timber Press",
+            "isbns": [
+                "0881926507",
+                "9780881926507"
+            ],
+            "newFormat": "Print Book",
+            "subjects": [
+                "Plants, Ornamental Japan",
+                "Landscape plants Japan",
+                "Native plants for cultivation Japan",
+                "Plantes de jardin Japon",
+                "Plantes paysagères Japon",
+                "Plantes indigènes cultivées Japon",
+                "Landscape plants",
+                "Native plants for cultivation",
+                "Plants, Ornamental",
+                "Japanischer Garten",
+                "Japan"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1255224438",
+            "title": "Quality Assessment Of Milk & Milk Products",
+            "creator": "D. K. Thompkinson",
+            "date": "2021",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "New India Publishing Agency (NIPA)",
+            "isbns": [
+                "9789390083725",
+                "9390083729"
+            ],
+            "newFormat": "eBook",
+            "subjects": ""
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1385524253",
+            "title": "Egg",
+            "creator": "Lizzie Stark",
+            "date": "2023",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "W. W. Norton & Company",
+            "isbns": [
+                "9780393531510",
+                "0393531511"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Cooking & Food",
+                "History",
+                "Medical",
+                "Nonfiction"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1621188203",
+            "title": "The Soil Nexus : Understanding Ecosystem Dynamics and Digital Innovations",
+            "creator": "Hamid Reza Pourghasemi",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Manchester University Press",
+            "publisher": "Elsevier",
             "isbns": [
-                "9781526197344",
-                "1526197340",
-                "9781526197320",
-                "1526197324"
+                "9780443452871",
+                "0443452873"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Agriculturists",
-                "Botanists",
-                "Botany",
-                "Gardeners",
-                "Gardening",
-                "Sexual minorities",
-                "Sexual minority culture",
-                "Agronomes",
-                "Botanistes",
-                "Jardiniers",
-                "Jardinage",
-                "Culture des minorités sexuelles",
-                "agriculturists",
-                "botanists",
-                "gardeners",
-                "gardening",
-                "SOCIAL SCIENCE / Gender Studies",
+                "Soil science",
+                "Digital mapping"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1622348040",
+            "title": "The Science of Soil Security : Multidisciplinary Perspectives",
+            "creator": "Daniela Figueroa",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Elsevier",
+            "isbns": [
+                "9780443406256",
+                "0443406251"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Soil management",
+                "Soil conservation"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1619446284",
+            "title": "Innovations for sustainable agriculture : from lab to farm to table",
+            "creator": "Katarzyna Chojnacka",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443135644",
+                "0443135649"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Agricultural innovations",
+                "Sustainable agriculture Technological innovations",
+                "Agriculture durable Innovations",
+                "Sustainable agriculture"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1614463460",
+            "title": "Zero-waste technologies in aquaculture : global perspectives and methods toward a circular economy",
+            "creator": "Soibam Khogen Singh",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443346903",
+                "0443346909"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Aquacultural engineering",
+                "Aquaculture Environmental aspects",
+                "Environmental engineering",
+                "Aquaculture",
+                "Aquaculture Aspect de l'environnement",
+                "Technique de l'environnement",
+                "environmental engineering"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1614462687",
+            "title": "Nanotechnology in photosynthesis : innovations for global food sustainability",
+            "creator": "Vishnu D. Rajput",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443443770",
+                "0443443777"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Food science Technological innovations",
+                "Food security",
+                "Nanotechnology",
+                "Photosynthesis",
+                "Science des aliments Innovations",
+                "Sécurité alimentaire",
+                "Nanotechnologie",
+                "Photosynthèse",
+                "Food science"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1030141381",
+            "title": "A Field Manual of Camel Diseases : Traditional and modern veterinary care for the dromedary",
+            "creator": "Ilse Kohler-Rollefson",
+            "date": "2001",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "",
+            "isbns": [
+                "9781780441153",
+                "1780441150"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Camels Diseases Congresses Handbooks, manuals, etc",
+                "Camels Diseases Alternative treatment Congresses Handbooks, manuals, etc",
+                "Camels Diseases Diagnosis Congresses Handbooks, manuals, etc",
+                "Camels Diseases Prevention Congresses Handbooks, manuals, etc",
+                "Camels Diseases Treatment Congresses Handbooks, manuals, etc",
+                "Camels Diseases"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1622672181",
+            "title": "Zion's last frontier : LDS ranchers, federal regulators, and the clash of the new west in Capitol Reef Country, Utah",
+            "creator": "Thomas E. Sheridan",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Arizona Press",
+            "isbns": [
+                "9780816557622",
+                "0816557624"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Ranching Government policy Utah History",
+                "Ranching Utah Religious aspects History",
+                "Ranchers Utah History",
+                "Latter Day Saints Utah History",
+                "Ethnology",
+                "Ranching Government policy Utah",
+                "Ranching Politique gouvernementale Utah",
+                "Ranching Politique gouvernementale Utah Histoire",
+                "Ranching Utah Aspect religieux Histoire",
+                "Ethnologie",
                 "Electronic books"
             ]
         },
         {
             "topic": "10000000",
-            "oclcNumber": "311060466",
-            "title": "Creating outdoor classrooms : schoolyard habitats and gardens for the Southwest",
-            "creator": "Lauri Macmillan Johnson",
-            "date": "2008",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "University of Texas Press",
-            "isbns": [
-                "9780292794177",
-                "0292794177"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "School gardens Southwestern States Design",
-                "Nature study Southwestern States",
-                "Outdoor learning laboratories Southwestern States",
-                "Nature Étude et enseignement États-Unis (Sud-Ouest)",
-                "Classes de nature États-Unis (Sud-Ouest)",
-                "ARCHITECTURE Landscape",
-                "GARDENING Garden Design",
-                "GARDENING Landscape",
-                "EDUCATION Teaching Methods & Materials General",
-                "Nature study",
-                "Outdoor learning laboratories",
-                "United States Southwestern States"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1545002263",
-            "title": "The basics of edible insect rearing : Handbook for the production chain",
-            "creator": "J. Claeys",
-            "date": "2022",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Brill | Wageningen Academic",
-            "isbns": [
-                "9086869025",
-                "9789086869022"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Insects Breeding and exploitation"
-            ]
-        },
-        {
-            "topic": "10000000",
-            "oclcNumber": "1617886513",
-            "title": "Canine science : an interdisciplinary look at our best friend",
-            "creator": "Ana Gabriela Jiménez",
+            "oclcNumber": "1622709739",
+            "title": "Sustainable agriculture and economic practices",
+            "creator": "Suhaib A. Bandh",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
             "publisher": "Springer",
             "isbns": [
-                "9783032315151",
-                "3032315158"
+                "9783032239853",
+                "3032239850"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Dogs",
-                "Dogs Behavior",
-                "Dogs Health",
-                "Veterinary medicine",
-                "Chiens",
-                "Chiens Mœurs et comportement",
-                "Chiens Santé",
-                "Médecine vétérinaire",
-                "veterinary medicine"
+                "Sustainable agriculture",
+                "Sustainable agriculture Economic aspects",
+                "Food security",
+                "Agriculture durable",
+                "Agriculture durable Aspect économique",
+                "Sécurité alimentaire",
+                "sustainable agriculture (discipline)"
             ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1622686992",
+            "title": "Innovations, technologies, and economic models for sustainable agriculture",
+            "creator": "Suhaib A. Bandh",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Springer",
+            "isbns": [
+                "9783032239938",
+                "3032239931"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sustainable agriculture Economic aspects",
+                "Agricultural innovations",
+                "Agriculture durable Aspect économique"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "560658051",
+            "title": "Do you love shrimp? : learn all about them",
+            "creator": "Jack Rudloe",
+            "date": "[©2010]",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "[FTPress Delivers]",
+            "isbns": [
+                "9780132143790",
+                "0132143798"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Shrimps",
+                "Shrimp fisheries",
+                "Shrimp culture",
+                "Crevettes",
+                "Crevettes Pêche commerciale",
+                "Crevettes Élevage",
+                "Caridea (infraorder)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "560658024",
+            "title": "The turtles vs. shrimp dilemma : conservation in conflict",
+            "creator": "Jack Rudloe",
+            "date": "[©2010]",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "[FTPress Delivers]",
+            "isbns": [
+                "9780137061617",
+                "0137061617"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Marine resources conservation",
+                "Sea turtles",
+                "Shrimp fisheries",
+                "Shrimps",
+                "Shrimp culture",
+                "Conservation des ressources marines",
+                "Tortues marines",
+                "Crevettes Pêche commerciale",
+                "Crevettes",
+                "Crevettes Élevage",
+                "Caridea (infraorder)",
+                "TECHNOLOGY & ENGINEERING Agriculture General"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "560658000",
+            "title": "Shrimp to eat and shrimp to heal : the future of shrimp fishing and farming",
+            "creator": "Jack Rudloe",
+            "date": "©2010",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "FT Press Delivers",
+            "isbns": [
+                "9780132143585",
+                "0132143585"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Shrimp fisheries",
+                "Shrimp culture",
+                "Shrimps",
+                "Crevettes Pêche commerciale",
+                "Crevettes Élevage",
+                "Crevettes",
+                "Caridea (infraorder)",
+                "TECHNOLOGY & ENGINEERING Agriculture General"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1154244059",
+            "title": "Essay on Gardens : A Chapter in the French Picturesque",
+            "creator": "Claude-Henri Watelet",
+            "date": "2013",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Pennsylvania Press",
+            "isbns": [
+                "9780812204131",
+                "0812204131"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Gardens France Early works to 1800",
+                "Gardens, French Early works to 1800",
+                "Picturesque, The Early works to 1800",
+                "Jardins France Ouvrages avant 1800",
+                "Jardins français Ouvrages avant 1800",
+                "Pittoresque Ouvrages avant 1800",
+                "Landscape",
+                "Garden Design",
+                "GARDENING",
+                "ARCHITECTURE",
+                "Gardens",
+                "Gardens, French",
+                "Picturesque, The",
+                "France",
+                "Electronic books",
+                "Early works",
+                "Architecture",
+                "Fine Art",
+                "Garden History"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "457179483",
+            "title": "Shrimp : the endless quest for pink gold",
+            "creator": "Jack Rudloe",
+            "date": "©2010",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "FT Press",
+            "isbns": [
+                "9780137049424",
+                "0137049420"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Shrimp fisheries",
+                "Shrimp culture",
+                "Shrimps",
+                "Crevettes Pêche commerciale",
+                "Crevettes Élevage",
+                "Crevettes",
+                "Caridea (infraorder)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1013939226",
+            "title": "Cultivated Power : Flowers, Culture, and Politics in the Reign of Louis XIV",
+            "creator": "Elizabeth Hyde",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Pennsylvania Press",
+            "isbns": [
+                "9780812204063",
+                "0812204069"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Louis XIV, King of France, 1638-1715",
+                "Ludwig, Frankreich, König, XIV",
+                "Gardens France History 17th century",
+                "Gardens France History 18th century",
+                "Gardens, French History 17th century",
+                "Gardens, French History 18th century",
+                "Jardins France Histoire 17e siècle",
+                "Jardins France Histoire 18e siècle",
+                "Jardins français Histoire 18e siècle",
+                "Jardins français Histoire 17e siècle",
+                "HISTORY / Europe / France",
+                "Gardens",
+                "Gardens, French",
+                "Gartenkunst",
+                "Pflanzensymbolik",
+                "France",
+                "Frankreich",
+                "Electronic books",
+                "History",
+                "1600-1799",
+                "Architecture",
+                "European History",
+                "Fine Art",
+                "Garden History",
+                "World History"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "986525914",
+            "title": "Multifunctional agriculture : achieiving sustainable development in Africa",
+            "creator": "Roger R. B. Leakey",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780128093061",
+                "0128093064"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Agroforestry Africa",
+                "Sustainable agriculture Africa",
+                "Agriculture Economic aspects Africa",
+                "Agroforesterie Afrique",
+                "Agriculture durable Afrique",
+                "Agriculture Aspect économique Afrique",
+                "Agriculture Economic aspects",
+                "Agroforestry",
+                "Sustainable agriculture",
+                "Africa"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "992471914",
+            "title": "Medici Gardens : From Making to Design",
+            "creator": "Raffaella Fabiani Giannetto",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Pennsylvania Press",
+            "isbns": [
+                "9781512821581",
+                "1512821586"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Medici, House of",
+                "Gardens in art",
+                "Gardens Italy Florence History 15th century",
+                "Gardens Italy Tuscany History 15th century",
+                "Jardins dans l'art",
+                "ARCHITECTURE Landscape",
+                "GARDENING Garden Design",
+                "GARDENING Landscape",
+                "Gardens",
+                "Italy Florence",
+                "Italy Tuscany",
+                "Electronic books",
+                "History",
+                "1400-1499",
+                "Architecture",
+                "Fine Art",
+                "Garden History"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1076781426",
+            "title": "Transforming the Frontier: Peace Parks and the Politics of Neoliberal Conservation in Southern Africa",
+            "creator": "Bram Büscher",
+            "date": "uuuu",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Twentieth Century Literature",
+            "isbns": [
+                "9780822399087",
+                "0822399083",
+                "9780822354048",
+                "0822354047"
+            ],
+            "newFormat": "eBook",
+            "subjects": ""
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "670430606",
+            "title": "Perspectives on sustainable resources in America",
+            "creator": "Roger A. Sedjo",
+            "date": "©2008",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Resources for the Future",
+            "isbns": [
+                "9781936331307",
+                "1936331306",
+                "9781136526053",
+                "1136526056",
+                "9781136526060",
+                "1136526064",
+                "9781136526015",
+                "1136526013",
+                "1280683252",
+                "9781280683251",
+                "9786613660190",
+                "6613660191"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Conservation of natural resources United States",
+                "Sustainable development United States",
+                "Développement durable États-Unis",
+                "BUSINESS & ECONOMICS Development Sustainable Development",
+                "NATURE Environmental Conservation & Protection",
+                "Conservation of natural resources",
+                "Sustainable development",
+                "Ressourcenmanagement",
+                "United States",
+                "USA"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "979741515",
+            "title": "Garden and Grove : the Italian Renaissance Garden in the English Imagination, 1600-1750",
+            "creator": "John Dixon Hunt",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Pennsylvania Press",
+            "isbns": [
+                "9780812292787",
+                "0812292782"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Gardens, English Italian influences",
+                "Gardens, Italian Influence",
+                "Gardens, Renaissance England",
+                "Gardens, Renaissance Italy Influence",
+                "Jardins italiens Influence",
+                "Jardins de la Renaissance Angleterre",
+                "Jardins de la Renaissance Italie Influence",
+                "ARCHITECTURE Landscape",
+                "GARDENING Garden Design",
+                "GARDENING Landscape",
+                "Gardens, Renaissance",
+                "Gardens, Renaissance Influence",
+                "Jardins Grande-Bretagne Angleterre (GB) Influence italienne",
+                "Jardins Italie",
+                "Jardins anglais influence italienne",
+                "Jardins de la Renaissance Italie",
+                "England",
+                "Italy",
+                "Architecture",
+                "Cultural Studies",
+                "Fine Art",
+                "Garden History",
+                "History",
+                "Literature"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1570362429",
+            "title": "Montrose : life in a garden",
+            "creator": "Nancy Goodwin",
+            "date": "2005",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Duke University Press",
+            "isbns": [
+                "9780822387190",
+                "0822387190"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Gardening North Carolina Hillsborough",
+                "Gardening",
+                "Montrose Garden (Hillsborough, N.C.)",
+                "North Carolina Hillsborough",
+                "North Carolina Hillsborough Montrose Garden",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "974635050",
+            "title": "Islamic Gardens and Landscapes",
+            "creator": "D. Fairchild Ruggles",
+            "date": "2011",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "University of Pennsylvania Press, Inc.",
+            "isbns": [
+                "0812207289",
+                "9780812207286"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Gardens, Persian",
+                "Islamic gardens",
+                "Jardins perses",
+                "Jardins islamiques",
+                "Landscape",
+                "GARDENING",
+                "ARCHITECTURE",
+                "Electronic books",
+                "Architecture",
+                "Cultural Studies",
+                "Fine Art",
+                "Garden History",
+                "Arts"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1266910676",
+            "title": "Nationalizing nature : Iguazu Falls and National Parks at the Brazil-Argentina Border",
+            "creator": "Frederico Freitas",
+            "date": "2021",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Cambridge University Press",
+            "isbns": [
+                "1108953735",
+                "9781108953733",
+                "1108957250",
+                "9781108957250"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Nature conservation Boundaries Iguaçu Falls (Argentina and Brazil)",
+                "South America Iguaçu Falls)"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1288424208",
+            "title": "Impact of artificial reefs on the environment and communities",
+            "creator": "Jorge Ramos",
+            "date": "2022",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Engineering Science Reference, an imprint of IGI Global",
+            "isbns": [
+                "9781668423462",
+                "1668423464",
+                "9781668423479",
+                "1668423472"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Artificial reefs Social aspects",
+                "Artificial reefs Economic aspects",
+                "Marine ecotourism",
+                "Sustainable tourism",
+                "Récifs artificiels Aspect social",
+                "Récifs artificiels Aspect économique",
+                "Écotourisme marin",
+                "Tourisme durable",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1572192518",
+            "title": "New Deal's Forest Army: How the Civilian Conservation Corps Worked",
+            "creator": "Benjamin F. Alexander",
+            "date": "2018",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Johns Hopkins University Press",
+            "isbns": [
+                "1421424576",
+                "9781421424576"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Civilian Conservation Corps (U.S.)",
+                "Reforestation",
+                "Natural Resources",
+                "History",
+                "Technology & Engineering",
+                "Nature"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1614462502",
+            "title": "Non-chicken poultry production",
+            "creator": "Caven Mguvane Mnisi",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443403255",
+                "0443403252"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Poultry",
+                "Volailles"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1354945669",
+            "title": "Global fishers : the politics of transnational movements",
+            "creator": "Elyse Noble Mills",
+            "date": "2023",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Fernwood Publishing",
+            "isbns": [
+                "9781773636160",
+                "1773636162",
+                "9781773636177",
+                "1773636170"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Fisheries Political activity",
+                "Fisheries Social aspects",
+                "Social movements",
+                "World politics",
+                "Pêches Activité politique",
+                "Pêches Aspect social",
+                "Mouvements sociaux",
+                "Politique mondiale",
+                "social movements"
+            ]
+        },
+        {
+            "topic": "10000000",
+            "oclcNumber": "1096652798",
+            "title": "Chilean Journal of agricultural and animal sciences",
+            "creator": "",
+            "date": "2013",
+            "language": "eng",
+            "generalFormat": "Jrnl",
+            "specificFormat": "Digital",
+            "publisher": "Multiple Vendors",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
+            "subjects": ""
         }
     ]
 }

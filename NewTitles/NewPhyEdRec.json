@@ -1,573 +1,1429 @@
 {
-    "period": "October 2026",
-    "updated": "As of 05 November 2026",
+    "period": "November 2026",
+    "updated": "As of 07 December 2026",
     "records": [
         {
             "topic": "58000000",
-            "oclcNumber": "1264086016",
-            "title": "Fútbol infantil",
-            "creator": "Endre Benedek",
-            "date": "2010",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108483",
-                "8499108482"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer for children Training",
-                "Soccer Training",
-                "Fútbol Entrenamiento"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1264086015",
-            "title": "Fútbol total : el entrenamiento físico del futbolista. Vol. I",
-            "creator": "Jürgen Weineck",
-            "date": "2017",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108490",
-                "8499108490"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1264085776",
-            "title": "Fútbol 250 ejercicios de entrenamiento",
-            "creator": "Endre Benedek",
-            "date": "2017",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108445",
-                "849910844X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621600629",
-            "title": "1009 nueve ejercicios y juegos de fútbol",
-            "creator": "José Segura Rius",
-            "date": "2009",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108421",
-                "8499108423"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer for children Coaching"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621600628",
-            "title": "Juegos multiculturales : 255 juegos tradicionales para un mundo global",
-            "creator": "Jaume Bantulà",
-            "date": "2016",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499107981",
-                "8499107982"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Physical education and training",
-                "Games",
-                "Éducation physique",
-                "Jeux"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1281958399",
-            "title": "150 ejercicios de entrenamiento para el portero de fútbol",
-            "creator": "René. Taelman",
-            "date": "2017",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499109183",
-                "8499109187"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Goalkeeping",
-                "Soccer Training"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621600431",
-            "title": "La planificación estratégica en las organizaciones deportivas",
-            "creator": "Fernando París Roche",
-            "date": "2016",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499102030",
-                "8499102034"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Strategic planning",
-                "Sports Gestion",
-                "Planification stratégique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621600191",
-            "title": "Manual de entrenamiento de fútbol : planificación y realización de 144 programas de entrenamiento",
-            "creator": "Gerhard Zeeb",
-            "date": "2015",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108872",
-                "8499108873"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Physical education and training",
-                "Éducation physique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621600099",
-            "title": "Dirección de centros deportivos : principales funciones y habilidades del director deportivo",
-            "creator": "Sergio Quesada Rettschlag",
-            "date": "2015",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108278",
-                "849910827X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Sports Gestion"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599958",
-            "title": "Fútbol : ¿cómo y cuándo entrenar la resistencia del futbolista? : más de 60 sesiones y medios de entrenamiento y evaluación",
-            "creator": "Juan Manuel Alfano",
-            "date": "2011",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108223",
-                "8499108229"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Physical fitness",
-                "Physical education and training",
-                "Éducation physique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599866",
-            "title": "La administración en el deporte : estrategias de administración, dirección, planeación y mercadotecnia para organizaciones deportivas",
-            "creator": "Othón Díaz",
-            "date": "2015",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499106281",
-                "8499106285"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Strategic planning",
-                "Sports Gestion",
-                "Planification stratégique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599849",
-            "title": "La preparación física en el fútbol",
-            "creator": "Gilles Cometti",
-            "date": "2017",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108681",
-                "8499108687"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Physical education and training",
-                "Éducation physique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599807",
-            "title": "Gestión y administración de organizaciones deportivas",
-            "creator": "Rubén Acosta Hernández",
-            "date": "2020",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108797",
-                "8499108792"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Sports Gestion"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599739",
-            "title": "Cómo organizar competiciones deportivas",
-            "creator": "John Byl",
-            "date": "2016",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499106335",
-                "8499106331"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Sports tournaments Management",
-                "Sports Gestion",
-                "Tournois (Sports et jeux) Gestion"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599683",
-            "title": "Juegos motrices cooperativos",
-            "creator": "Jaume Bantulà",
-            "date": "2019",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499107882",
-                "8499107885"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Physical education for children",
-                "Games Study and teaching (Elementary)",
-                "Group work in education",
-                "Éducation physique pour enfants",
-                "Jeux Étude et enseignement (Primaire)",
-                "Enseignement Travail en équipe"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599693",
-            "title": "Vademécum de protocolo y ceremonial deportivo : la organización de los distintos eventos deportivos",
-            "creator": "Jorge J. Fernández Vázquez",
-            "date": "2011",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108070",
-                "8499108075"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports administration",
-                "Sports Gestion"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599662",
-            "title": "Tratado general de fútbol : guía práctica de ejercicios de entrenamiento",
-            "creator": "Jorge Castelo",
-            "date": "2009",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108889",
-                "8499108881"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Physical education and training",
-                "Éducation physique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599681",
-            "title": "Fútbol : recursos y consignas para el entrenamiento técnico-táctico",
-            "creator": "Francisco Javier Molina Caballero",
-            "date": "2008",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108117",
-                "8499108113"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Physical education and training",
-                "Éducation physique"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599649",
-            "title": "Manual para el entrenamiento de porteros de fútbol base",
-            "creator": "Aitor Ares Ikaran",
-            "date": "2011",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108100",
-                "8499108105"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Goalkeeping",
-                "Soccer Training"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599648",
-            "title": "Manual del entrenador de fútbol moderno",
-            "creator": "Antonio Gomá Oliva",
-            "date": "2018",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108476",
-                "8499108474"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Training",
-                "Soccer Anthropological aspects"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599521",
-            "title": "Juegos sensoriales y de conocimiento corporal",
-            "creator": "Teresa Lleixà Arribas",
-            "date": "2017",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108520",
-                "8499108520"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Physical education for children",
-                "Educational games",
-                "Éducation physique pour enfants"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599505",
-            "title": "Fútbol : entrenamiento para niños y jóvenes",
-            "creator": "Detlev Brüggemann",
-            "date": "2004",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499109206",
-                "8499109209"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer for children Training",
-                "Soccer for children Coaching"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621599453",
-            "title": "La enseñanza y el entrenamiento del fútbol 7",
-            "creator": "Rui Pedro Pacheco",
-            "date": "2016",
-            "language": "spa",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Paidotribo",
-            "isbns": [
-                "9788499108704",
-                "8499108709"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Soccer Study and teaching",
-                "Physical education for children",
-                "Éducation physique pour enfants"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1083265924",
-            "title": "Marketing en el fitness. : gestión de servicios deportivos : fidelizar y captar nuevos clientes",
-            "creator": "Alain Ferrand",
+            "oclcNumber": "947084680",
+            "title": "Journal of sport science and fitness",
+            "creator": "",
             "date": "2012",
-            "language": "spa",
-            "generalFormat": "Book",
+            "language": "ind",
+            "generalFormat": "Jrnl",
             "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9788499108254",
-                "8499108253"
-            ],
-            "newFormat": "eBook",
+            "publisher": "[Universitas Negeri Semarang]",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
             "subjects": [
-                "Personal trainers Marketing",
-                "Physical fitness centers Management",
-                "Physical fitness centers Marketing",
-                "Physical fitness centers Economic aspects",
-                "Services industries Marketing",
-                "Centres de mise en forme Gestion",
-                "Centres de mise en forme Aspect économique"
+                "Sports Periodicals",
+                "Sports",
+                "Electronic journals",
+                "Periodicals"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1601952383",
-            "title": "El Homo ludens revisitado: una mirada desde la modernidad líquida y las sociedades de control",
-            "creator": "Rodríguez Acevedo, Juan Manuel",
-            "date": "2025",
-            "language": "spa",
+            "oclcNumber": "1484200086",
+            "title": "Sneakers : Mode, genre et masculinité, du Bronx à la marchandisation",
+            "creator": "Yuniya Kawamura",
+            "date": "2020",
+            "language": "fre",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "",
+            "publisher": "Presses universitaires du Septentrion",
             "isbns": [
-                "9789585063501",
-                "9585063506"
+                "275742839X",
+                "9782757428399"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Video games Philosophy",
-                "Play Philosophy",
-                "Jeu Philosophie",
-                "PHILOSOPHY / Political"
+                "Social Issues",
+                "sneakers",
+                "sous-culture",
+                "mode",
+                "genre",
+                "collectionneurs",
+                "communauté",
+                "culture de masse",
+                "sociologie",
+                "hip-hop",
+                "sneakerheads",
+                "fashion studies",
+                "gender studies",
+                "Bronx",
+                "New York"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1083459985",
-            "title": "Manual de ayudas en gimnasia",
-            "creator": "Carlos Araújo",
-            "date": "2004",
-            "language": "spa",
+            "oclcNumber": "1484199935",
+            "title": "René Deleplace : Du Rugby de mouvement à un projet global pour l'EPS et les STAPS",
+            "creator": "Daniel Bouthier",
+            "date": "2022",
+            "language": "fre",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo México",
+            "publisher": "Presses universitaires du Septentrion",
             "isbns": [
-                "9788499108025",
-                "8499108024"
+                "2757424300",
+                "9782757424308"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Gymnastics",
-                "Gymnastique",
-                "gymnastics"
+                "Deleplace, René, 1922-2010",
+                "Hospitality  Leisure  Sport & Tourism",
+                "René Deleplace",
+                "STAPS",
+                "EPS",
+                "rugby",
+                "sport",
+                "PUC"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1224587465",
-            "title": "A Brief History of the Black Quarterback: An Economist's View",
-            "creator": "David Berri",
+            "oclcNumber": "1135845728",
+            "title": "Kinanthropometry IX",
+            "creator": "",
+            "date": "2006",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Taylor & Francis",
+            "isbns": [
+                "9780203970157",
+                "0203970152",
+                "9780415380539",
+                "0415380537",
+                "9780415484930",
+                "0415484936",
+                "9781134179541",
+                "1134179545",
+                "9781134179589",
+                "1134179588",
+                "9781134179596",
+                "1134179596"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Science",
+                "Sciences",
+                "sciences (philosophy)",
+                "science (modern discipline)",
+                "Human biology",
+                "Sports & outdoor recreation",
+                "Science / Life Sciences / Human Anatomy & Physiology",
+                "Sports & Recreation / Cycling",
+                "Body,composition,endomorphic,mesomorphs,fat,free,mass,dual,energy,x-ray"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1484159554",
+            "title": "La gestion du risque dans le sport : Regards croisés 1962-2012",
+            "creator": "Alex Boisgrollier",
+            "date": "2021",
+            "language": "fre",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Presses universitaires du Septentrion",
+            "isbns": [
+                "2757435000",
+                "9782757435007",
+                "2757413244",
+                "9782757413241"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sports Risk management France",
+                "Sports Gestion du risque France",
+                "France"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "951222835",
+            "title": "In search of an alternative biopolitics : anti-bullfighting, animality, and the environment in contemporary Spain",
+            "creator": "Katarzyna Olga Beilin",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "The Ohio State University Press",
+            "isbns": [
+                "9780814273920",
+                "0814273920"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Bullfights Political aspects Spain 21st century",
+                "Animal rights Spain 21st century",
+                "Biopolitics Spain 21st century",
+                "Animaux Droits Espagne 21e siècle",
+                "Biopolitique Espagne 21e siècle",
+                "PERFORMING ARTS Reference",
+                "LITERARY CRITICISM General",
+                "Animal rights",
+                "Biopolitics",
+                "Bullfights Political aspects",
+                "Spain",
+                "Electronic books",
+                "2000-2099"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1586280520",
+            "title": "Fallout and philosophy : thinking outside the shelter",
+            "creator": "Nathan Kellen",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394334230",
+                "1394334230",
+                "9781394334223",
+                "1394334222",
+                "9781394334247",
+                "1394334249"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Fallout (Video game)",
+                "Fallout (Television program)",
+                "Apocalypse in popular culture",
+                "PHILOSOPHY",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1621289957",
+            "title": "Human Rights and Sport Contested Fields of Justice",
+            "creator": "Sarah Joseph",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Oxford University Press",
+            "isbns": [
+                "9780191864315",
+                "0191864315"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Human rights in sports"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1626398138",
+            "title": "Legacy of Pat Summitt : players, colleagues, family, and friends who knew her best",
+            "creator": "",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "UNIV OF TENNESSEE PRESS",
+            "isbns": [
+                "9798895274316"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Summitt, Pat, 1952-2016",
+                "Women basketball coaches United States Biography",
+                "Basket-ball Entraîneuses États-Unis Biographies",
+                "Women",
+                "BIOGRAPHY & AUTOBIOGRAPHY",
+                "Alzheimer's & Dementia",
+                "Diseases",
+                "HEALTH & FITNESS",
+                "Basketball",
+                "SPORTS & RECREATION",
+                "Coaching",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "944727444",
+            "title": "K2 and the Invisible Footmen",
+            "creator": "Caipirinha Productions",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Caipirinha Productions",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Mountaineering Pakistan K2 (Mountain)",
+                "Mountaineering",
+                "Travel",
+                "K2 (Pakistan : Mountain) Description and travel",
+                "Pakistan Description and travel",
+                "K2 (Pākistān) Descriptions et voyages",
+                "Pakistan",
+                "Pakistan K2 (Mountain)",
+                "Webcast",
+                "Educational films",
+                "Internet videos",
+                "Films éducatifs",
+                "Vidéos sur Internet"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "5938830",
+            "title": "Stamma on the game of chess; containing numerous openings of games, and one hundred critical situations, illustrated on colored diagrams",
+            "creator": "Philip Stamma",
+            "date": "1818",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "W.H. Reid",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Chess",
+                "Échecs (Jeu)",
+                "chess"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "3259721",
+            "title": "Chess strategetics; Illustrated. Military art and science adapted to the chessboard",
+            "creator": "Franklin Knowles Young",
+            "date": "[1900]",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Little, Brown and Co.",
+            "isbns": "",
+            "newFormat": "Print Book",
+            "subjects": [
+                "Chess",
+                "Échecs (Jeu)",
+                "chess"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1564840782",
+            "title": "The score : how to stop playing somebody else's game",
+            "creator": "C. Thi Nguyen",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Penguin Press",
+            "isbns": [
+                "0593655664",
+                "9780593655665"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Games Psychological aspects",
+                "Games Philosophy",
+                "Jeux Aspect psychologique",
+                "Jeux Philosophie",
+                "Decision-Making & Problem Solving",
+                "BUSINESS & ECONOMICS",
+                "Logic",
+                "PHILOSOPHY",
+                "SELF-HELP",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1159044058",
+            "title": "Why we swim",
+            "creator": "Bonnie Tsui",
+            "date": "2021",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Algonquin Books of Chapel Hill",
+            "isbns": [
+                "1643751379",
+                "9781643751375"
+            ],
+            "newFormat": "Print Book",
+            "subjects": [
+                "Swimming",
+                "Natation",
+                "swimming",
+                "Creative nonfiction",
+                "Essais fictionnels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1105314123",
+            "title": "Why we swim",
+            "creator": "Bonnie Tsui",
+            "date": "2020",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "PrintBook",
+            "publisher": "Algonquin Books of Chapel Hill",
+            "isbns": [
+                "9781616207861",
+                "1616207868"
+            ],
+            "newFormat": "Print Book",
+            "subjects": [
+                "Swimming",
+                "Natation",
+                "swimming",
+                "SPORTS & RECREATION General",
+                "Creative nonfiction",
+                "Essais fictionnels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "60619293",
+            "title": "Sport",
+            "creator": "",
+            "date": "1946",
+            "language": "eng",
+            "generalFormat": "Jrnl",
+            "specificFormat": "Digital",
+            "publisher": "Macfadden Publications",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
+            "subjects": [
+                "Sports Periodicals",
+                "Sports Périodiques",
+                "Sports",
+                "Periodicals",
+                "periodicals",
+                "Périodiques"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1484187069",
+            "title": "KINDER UND JUGENDLICHE MIT KORPERBEHINDERUNG IM GEMEINSAMEN UNTERRICHT;BEFUNDE AUS NATIONALER UND INTERNATIONALER BILDUNGSFORSCHUNG",
+            "creator": "CHRISTIAN WALTER-KLOSE",
+            "date": "2019",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "WBV MEDIA GMBH & CO KG",
+            "isbns": [
+                "3763975357",
+                "9783763975358"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "People with disabilities Education",
+                "Children with disabilities Education",
+                "Inclusive education",
+                "Personnes handicapées Éducation",
+                "Enfants handicapés Éducation",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1003264612",
+            "title": "Fußballfans, Fantum und Forschung : wie Studierende sich mit Fankultur auseinandersetzen",
+            "creator": "Gabriel Duttler",
+            "date": "2015",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Cuvillier Verlag",
+            "isbns": [
+                "9783736949119",
+                "3736949111"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Soccer fans Germany",
+                "Soccer fans",
+                "Germany"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "61314096",
+            "title": "Physical & health education journal",
+            "creator": "Canadian Association for Health, Physical Education, Recreation, and Dance",
+            "date": "2000",
+            "language": "eng",
+            "generalFormat": "Jrnl",
+            "specificFormat": "Digital",
+            "publisher": "CAHPERD = ACSEPLD",
+            "isbns": "",
+            "newFormat": "eJournal, eMagazine",
+            "subjects": [
+                "Canadian Association for Health, Physical Education, Recreation, and Dance Periodicals",
+                "Association canadienne pour la santé, l'éducation physique, le loisir et la danse Périodiques",
+                "Canadian Association for Health, Physical Education, Recreation, and Dance",
+                "Physical education and training Canada Periodicals",
+                "Physical education for children Canada Periodicals",
+                "Physical education for youth Canada Periodicals",
+                "Physical fitness Canada Periodicals",
+                "Physical fitness for youth Canada Periodicals",
+                "Éducation physique Canada Périodiques",
+                "Éducation physique pour enfants Canada Périodiques",
+                "Condition physique des jeunes Canada Périodiques",
+                "Condition physique Canada Périodiques",
+                "Éducation physique pour jeunes Canada Périodiques",
+                "Physical fitness for youth",
+                "Physical education and training",
+                "Physical education for children",
+                "Physical education for youth",
+                "Physical fitness",
+                "Éducation physique",
+                "Condition physique",
+                "Éducation à la santé",
+                "Canada",
+                "periodicals",
+                "Periodicals",
+                "Périodique électronique (Descripteur de forme)",
+                "Ressource Internet (Descripteur de forme)",
+                "Périodiques"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1421934405",
+            "title": "Whitewater rescues : true stories of survival, bravery, and quick thinking",
+            "creator": "Charles C. Walbridge",
+            "date": "2024",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Menasha Ridge Press",
+            "isbns": [
+                "9781634043854",
+                "1634043855"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "White-water canoeing Safety measures",
+                "Rafting (Sports) Safety measures",
+                "Kayaking Safety measures",
+                "Search and rescue operations",
+                "Rafting Sécurité Mesures",
+                "Kayak Sécurité Mesures"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237668193",
+            "title": "Baseball. Part 9, Home",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Aaron, Hank, 1934-2021",
+                "Rose, Pete, 1941-2024",
+                "Clemente, Roberto, 1934-1972",
+                "Flood, Curt, 1938-1997",
+                "Finley, Charles Oscar, 1918-1996",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237668054",
+            "title": "Baseball. Part 2, Something like a war",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Mathewson, Christy, 1880-1925",
+                "McGraw, John Joseph, 1873-1934",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237667774",
+            "title": "Baseball. Part 1, Our game",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237667626",
+            "title": "Baseball. Part 11, The tenth inning : bottom of the tenth",
+            "creator": "Ken Burns",
+            "date": "2010",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Bonds, Barry, 1964-",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237667625",
+            "title": "Baseball. Part 6, The national pastime",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "DiMaggio, Joe, 1914-1999",
+                "Williams, Ted, 1918-2002",
+                "Robinson, Jackie, 1919-1972",
+                "Rickey, Branch, 1881-1965",
+                "Baseball United States History",
+                "African American baseball players United States History",
+                "Joueurs de base-ball noirs américains États-Unis Histoire",
+                "African American baseball players",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237667100",
+            "title": "Baseball. Part 7, The capital of baseball",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Mays, Willie, 1931-2024",
+                "Thomson, Bobby, 1923-2010",
+                "Mantle, Mickey, 1931-1995",
+                "Berra, Yogi, 1925-2015",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237665483",
+            "title": "Baseball. Part 3, The faith of 50 million people",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Cobb, Ty, 1886-1961",
+                "Jackson, Joe, 1888-1951",
+                "Alexander, Grover Cleveland, 1887-1950",
+                "Landis, Kenesaw Mountain, 1866-1944",
+                "Mack, Connie, 1862-1956",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1241539211",
+            "title": "Baseball. Part 4, A national heirloom",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Ruth, Babe, 1895-1948",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1545596136",
+            "title": "Roman Kostomarov : born twice",
+            "creator": "Mikhail Shchedrinsky",
+            "date": "2024",
+            "language": "rus",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Reniksa",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Kostomarov, Roman",
+                "Ice dancers Russia Biography",
+                "Amputees Rehabilitation Biography",
+                "Personnes amputées Réadaptation Biographies",
+                "Amputees Rehabilitation",
+                "Ice dancers",
+                "Russia",
+                "Streaming video",
+                "Biographical films",
+                "Biographies",
+                "Documentary films",
+                "Feature films",
+                "Films biographiques"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "959410990",
+            "title": "Proceedings of the International Conference on Game Jams, Hackathons, and Game Creation Events",
+            "creator": "International Conference on Game Jams, Hackathons, and Game Creation Events",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "ACM",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Congresses",
+                "Computer software Development Congresses",
+                "Computer games",
+                "Computer software Development",
+                "Conference papers and proceedings"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237670774",
+            "title": "Baseball. Part 5, Shadow ball",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Ruth, Babe, 1895-1948",
+                "Paige, Satchel, 1906-1982",
+                "Gibson, Josh, 1911-1947",
+                "Gehrig, Lou, 1903-1941",
+                "Baseball United States History",
+                "African American baseball players United States History",
+                "Joueurs de base-ball noirs américains États-Unis Histoire",
+                "African American baseball players",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237670712",
+            "title": "Baseball. Part 10, The tenth inning : top of the tenth",
+            "creator": "Ken Burns",
+            "date": "2010",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Sosa, Sammy, 1968-",
+                "McGwire, Mark, 1963-",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1237670605",
+            "title": "Baseball. Part 8, A whole new ball game",
+            "creator": "Ken Burns",
+            "date": "1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Public Broadcasting Service",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Koufax, Sandy, 1935-",
+                "Maris, Roger, 1934-1985",
+                "Gibson, Bob, 1935-2020",
+                "Yastrzemski, Carl",
+                "Musial, Stan, 1920-2013",
+                "Baseball United States History",
+                "Baseball",
+                "Manners and customs",
+                "United States Social life and customs",
+                "États-Unis Mœurs et coutumes",
+                "United States",
+                "Documentary television programs",
+                "History",
+                "Nonfiction television programs",
+                "Documentaires télévisés",
+                "Émissions télévisées autres que de fiction"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1617485488",
+            "title": "Play like a fangirl : creative desire in video games",
+            "creator": "Kristine Ask",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "The MIT Press, Massachusetts Institute of Technology",
+            "isbns": [
+                "9780262056885",
+                "0262056887",
+                "9780262056878",
+                "0262056879"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sex in video games",
+                "Homosexuality in video games",
+                "Women video gamers",
+                "Desire",
+                "Joueuses de jeux vidéo",
+                "SOCIAL SCIENCE / Media Studies",
+                "GAMES & ACTIVITIES / Video & Mobile",
+                "SOCIAL SCIENCE / Human Sexuality (see also PSYCHOLOGY / Human Sexuality)",
+                "Fans (Persons)",
+                "Pleasure Social aspects",
+                "Video games Social aspects",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1622698441",
+            "title": "Spin, speed and strategy : a mathematical guide to table tennis",
+            "creator": "Xiu Ji",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Springer",
+            "isbns": [
+                "9783032255181",
+                "303225518X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Table tennis Mathematics",
+                "Tennis de table Mathématiques"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1622682770",
+            "title": "A general history of Chinese wushu. Volume 1, From the Shang-Zhou to the Sui-Tang dynasties",
+            "creator": "Zhang Zhen",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Palgrave Macmillan ; Beijing Sport University Press",
+            "isbns": [
+                "9789819579884",
+                "9819579880"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Martial arts Social aspects China",
+                "Martial arts Political aspects China",
+                "Martial arts China History",
+                "Martial arts Social aspects",
+                "Martial arts History",
+                "Martial arts",
+                "China",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1622649979",
+            "title": "Maiden, mother, and crone : female monstrosity in video games",
+            "creator": "Sarah Stang",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Palgrave Macmillan",
+            "isbns": [
+                "9783032251152",
+                "303225115X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Women in video games",
+                "Monstrosity",
+                "Misogyny",
+                "Misogynie"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "979577787",
+            "title": "Tennis Science for Tennis Players",
+            "creator": "Howard Brody",
             "date": "2010",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Pearson",
+            "publisher": "University of Pennsylvania Press",
             "isbns": [
-                "9780131389199",
-                "013138919X"
+                "9780812201468",
+                "0812201469"
             ],
             "newFormat": "eBook",
             "subjects": [
+                "Tennis Equipment and supplies",
+                "Tennis",
+                "Tennis Matériel",
+                "tennis",
+                "SCIENCE Physics General",
+                "Electronic books",
+                "Leisure",
+                "Physical Sciences",
+                "Recreation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "904769470",
+            "title": "Minecraft for dummies",
+            "creator": "Jacob Cordeiro",
+            "date": "2013",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons",
+            "isbns": [
+                "9781118537169",
+                "1118537165",
+                "9781118537138",
+                "1118537130",
+                "1118537149",
+                "9781118537145"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Video games Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Jeux vidéo Guides, manuels, etc",
+                "COMPUTERS Programming Games",
+                "Minecraft (Game)",
+                "Video games",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1124929600",
+            "title": "Players making decisions : game design essentials and the art of understanding your players",
+            "creator": "Zack Hiwiller",
+            "date": "2020",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Peachpit Press",
+            "isbns": [
+                "9780136500018",
+                "0136500013"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Design",
+                "Jeux vidéo Conception"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "900898196",
+            "title": "The ultimate guide to Minecraft : multiplayer and resource packs",
+            "creator": "Joel Comm",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Video games",
+                "Video Games",
+                "Minecraft (Jeu)",
+                "Jeux vidéo",
+                "video games"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "276462199",
+            "title": "Television sports production",
+            "creator": "Jim Owens",
+            "date": "©2007",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Focal Press",
+            "isbns": [
+                "0080475264",
+                "9780080475264"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Television broadcasting of sports",
+                "Television Production and direction",
+                "Émissions sportives télévisées",
+                "Télévision Production et réalisation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "892798973",
+            "title": "Minecraft recipes for dummies",
+            "creator": "Jesse Stay",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781118968291",
+                "1118968298",
+                "9781118968284",
+                "111896828X",
+                "1118968271",
+                "9781118968277"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Video games Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Jeux vidéo Guides, manuels, etc",
+                "GAMES Board",
+                "Minecraft (Game)",
+                "Video games",
+                "handbooks",
+                "Handbooks and manuals",
+                "Guides et manuels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "939394704",
+            "title": "Building an RPG with Unreal : get to grips with building the foundations of an RPG using Unreal Engine 4",
+            "creator": "Steve Santello",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Packt Publishing",
+            "isbns": [
+                "9781785281280",
+                "1785281283"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Fantasy games Development",
+                "Video games Development",
+                "COMPUTERS. Programming Languages C++",
+                "Computer games Design",
+                "UnrealScript (Computer program language)",
+                "Video games Design"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "926045032",
+            "title": "Digital engineering with Minecraft",
+            "creator": "James F. Kelly",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": [
+                "9780134213293",
+                "0134213297",
+                "0789755475",
+                "9780789755476"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Three-dimensional imaging",
+                "Minecraft (Jeu)",
+                "Imagerie tridimensionnelle",
+                "three-dimensional"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "894047026",
+            "title": "The ultimate survival and redstone guide to minecraft",
+            "creator": "Joel Comm",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Que Publishing",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Video games",
+                "Video Games",
+                "Minecraft (Jeu)",
+                "Jeux vidéo",
+                "video games"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "861183790",
+            "title": "Learning game development with Unity 3D",
+            "creator": "Robert Wiebe",
+            "date": "2013",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "InfiniteSkills",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Video games Design",
+                "Video games Development",
+                "Three-dimensional imaging",
+                "Computer graphics",
+                "Imaging, Three-Dimensional",
+                "Computer Graphics",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Développement",
+                "Imagerie tridimensionnelle",
+                "Infographie",
+                "three-dimensional",
+                "computer graphics"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "974372893",
+            "title": "Das Minecraft Architekten-Buch : Schneller, einfacher und größer bauen mit 3D-Tools",
+            "creator": "James F. Kelly",
+            "date": "2016",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Dpunkt.verlag",
+            "isbns": [
+                "3864919894",
+                "9783864919893"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "976407964",
+            "title": "Designing games that people want to play : understanding the meaning of fun in gameplay and using this in your game design",
+            "creator": "Jon Manning",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "O'Reilly",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Video games Design",
+                "Streaming video",
+                "Jeux vidéo Conception",
+                "Vidéo en continu",
+                "streaming video",
+                "Computer games Design"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "893588023",
+            "title": "Introduction to game design",
+            "creator": "John Sharp",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Addison Wesley",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Video games Design",
+                "Streaming video",
+                "Jeux vidéo Conception",
+                "Vidéo en continu",
+                "streaming video"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1027223429",
+            "title": "Das Buch zu Minecraft : Orientierung & erste Schritte, Überlebensstrategien, Tipps & Rezepte",
+            "creator": "Stefan Pietraszak",
+            "date": "2016",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Dpunkt.verlag",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Minecraft (Game)",
+                "Handbook",
+                "handbooks",
+                "Handbooks and manuals",
+                "Guides et manuels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "929952688",
+            "title": "Sams teach yourself mod development for Minecraft in 24 hours",
+            "creator": "Jimmy Koene",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Sams",
+            "isbns": [
+                "9780134389783",
+                "0134389786",
+                "0672337630",
+                "9780672337635"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "927145107",
+            "title": "Absolute beginner's guide to Minecraft Mods programming : no experience necessary!",
+            "creator": "Rogers Cadenhead",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": [
+                "9780134277721",
+                "0134277724"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Video games Programming",
+                "Electric controllers Computer simulation",
+                "Virtual reality Computer programs",
+                "Minecraft (Jeu)",
+                "Jeux vidéo Programmation",
+                "Régulateurs électriques Simulation par ordinateur",
+                "Réalité virtuelle Logiciels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "830085710",
+            "title": "Managing major sports events : theory and practice",
+            "creator": "Milena M. Parent",
+            "date": "©2013",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Routledge",
+            "isbns": [
+                "9780415672283",
+                "0415672287",
+                "9781299278929",
+                "1299278922",
+                "9781136477171",
+                "1136477179"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sports administration",
+                "Sports Gestion"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "614432130",
+            "title": "A century of mistakes in baseball",
+            "creator": "David J. Berri",
+            "date": "c2010",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "FT Press Delivers",
+            "isbns": [
+                "9780131388420",
+                "0131388428",
+                "9780131388444",
+                "0131388444"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Baseball United States",
                 "Professional sports Economic aspects United States",
                 "Professional sports Social aspects United States",
                 "Sports professionnels Aspect économique États-Unis",
                 "Sports professionnels Aspect social États-Unis",
+                "GAMES / Gambling / Sports",
+                "SPORTS & RECREATION / Business Aspects",
+                "SPORTS & RECREATION / Essays",
+                "SPORTS & RECREATION / History",
+                "SPORTS & RECREATION / Reference",
+                "TRAVEL / Special Interest / Sports",
+                "Baseball",
                 "Professional sports Economic aspects",
                 "Professional sports Social aspects",
                 "United States"
@@ -575,822 +1431,1358 @@
         },
         {
             "topic": "58000000",
-            "oclcNumber": "164935952",
-            "title": "La gestión del sponsoring deportivo : principios estratégicos, operativos y jurídicos",
-            "creator": "Alain Ferrand",
-            "date": "©2007",
-            "language": "spa",
+            "oclcNumber": "933610285",
+            "title": "Das Minecraft Insider-Buch",
+            "creator": "Stephen J. O'Brien",
+            "date": "2015",
+            "language": "ger",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Editorial Paidotribo",
-            "isbns": [
-                "9781429482943",
-                "142948294X"
-            ],
+            "publisher": "Dpunkt.verlag",
+            "isbns": "",
             "newFormat": "eBook",
             "subjects": [
-                "Sports administration",
-                "Sports sponsorship",
-                "Sports Gestion",
-                "Parrainage sportif",
-                "SPORTS & RECREATION Essays",
-                "SPORTS & RECREATION History",
-                "SPORTS & RECREATION Business Aspects",
-                "SPORTS & RECREATION Reference",
-                "GAMES Gambling Sports",
-                "TRAVEL Special Interest Sports",
-                "Ciencia de la gestión",
-                "Deportes Marcas registradas",
-                "Deportes Publicidad Economía"
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1621599450",
-            "title": "1000 ejercicios y juegos de gimnasia rítmica deportiva",
-            "creator": "Anna Barta Peregot",
-            "date": "2018",
-            "language": "spa",
+            "oclcNumber": "900788590",
+            "title": "The ultimate player's guide to Minecraft",
+            "creator": "Stephen J. O'Brien",
+            "date": "2015",
+            "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Paidotribo",
+            "publisher": "Que",
             "isbns": [
-                "9788499107851",
-                "8499107850"
+                "9780133900668",
+                "0133900665",
+                "0789753588",
+                "9780789753588"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Rhythmic gymnastics",
-                "Gymnastique rythmique et sportive",
-                "Physical Education",
-                "EDUCATION",
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "898190863",
+            "title": "The ultimate player's guide to Minecraft",
+            "creator": "Stephen J. O'Brien",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": [
+                "9780133853797",
+                "0133853799",
+                "078975343X",
+                "9780789753434"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Building Video games",
+                "Minecraft (Jeu)",
+                "Building",
+                "Computer games"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "908199990",
+            "title": "Make a 2D RPG in a weekend : with RPG Maker VX Ace",
+            "creator": "Darrin Perez",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "1484210417",
+                "9781484210413"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Design",
+                "Video games Programming",
+                "Fantasy games",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Programmation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "936446517",
+            "title": "Program arcade games : with Python and Pygame",
+            "creator": "Paul Vincent Craven",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "1484217896",
+                "9781484217894",
+                "9781484217900",
+                "148421790X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Programming",
+                "Python (Computer program language)",
+                "Computer programming",
+                "Jeux vidéo Programmation",
+                "Programmation (Informatique)",
+                "Python (Langage de programmation)",
+                "computer programming"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "900652430",
+            "title": "Beggining RPG maker XV Ace",
+            "creator": "Darrin Perez",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "1484207858",
+                "9781484207857"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Design",
+                "Video games Programming",
+                "Fantasy games",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Programmation",
+                "Computer games Design"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "953971806",
+            "title": "The ultimate player's guide to Lego Dimensions (unofficial guide)",
+            "creator": "James F. Kelly",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": [
+                "9780134467368",
+                "0134467361"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Handbooks, manuals, etc",
+                "LEGO toys Handbooks, manuals, etc",
+                "LEGO toys Video games",
+                "Jeux vidéo Guides, manuels, etc",
+                "LEGO (Jouets) Guides, manuels, etc",
+                "GAMES & ACTIVITIES Video & Electronic",
+                "LEGO toys",
+                "Video games",
+                "Computer games",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "913535098",
+            "title": "Minecraft modding with Forge : a hands-on introduction to Java programming for kids",
+            "creator": "Aditya Gupta",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Infinite Skills",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Java (Computer program language)",
+                "Video games Programming",
+                "Streaming video",
+                "Minecraft (Jeu)",
+                "Java (Langage de programmation)",
+                "Jeux vidéo Programmation",
+                "Vidéo en continu",
+                "streaming video"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "953865333",
+            "title": "Computer games and technical communication : critical methods & applications at the intersection",
+            "creator": "Jennifer DeWinter",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Routledge",
+            "isbns": [
+                "9781317162605",
+                "1317162609",
+                "9781315573243",
+                "1315573245"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Handbooks, manuals, etc",
+                "Technical writing",
+                "Communication of technical information",
+                "Rédaction technique",
+                "Information technique",
+                "technical writing",
+                "SCIENCE Philosophy & Social Aspects",
+                "Electronic games",
+                "handbooks",
+                "Handbooks and manuals",
+                "Guides et manuels"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "915143294",
+            "title": "Das große Minecraft-Buch",
+            "creator": "Stephen J. O'Brien",
+            "date": "2015",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "dpunkt.verlag",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Video games Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Jeux vidéo Guides, manuels, etc",
+                "Minecraft (Game)",
+                "Video games",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "900611210",
+            "title": "The ultimate expert's guide to Minecraft",
+            "creator": "Joel Comm",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Que Publishing",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "929474013",
+            "title": "Advanced strategy guide to Minecraft",
+            "creator": "Stephen J. O'Brien",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que Publishing",
+            "isbns": [
+                "9780134275789",
+                "0134275780",
+                "0789755734",
+                "9780789755735"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Video games Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Jeux vidéo Guides, manuels, etc",
+                "Minecraft (Game)",
+                "Video games",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "913535085",
+            "title": "Design great video games",
+            "creator": "Zach Comm",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Video games Design",
+                "Video games Evaluation",
+                "Streaming video",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Évaluation",
+                "Vidéo en continu",
+                "streaming video"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "885819607",
+            "title": "Beginners app development with Corona SDK",
+            "creator": "Rafael Hernández",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "InfiniteSkills",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Video games Design",
+                "Application software Development",
+                "Mobile games Design",
+                "Lua (Computer program language)",
+                "Jeux vidéo Conception",
+                "Logiciels d'application Développement",
+                "Lua (Langage de programmation)",
+                "Computer games Design",
+                "Electronic videos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "962419805",
+            "title": "Sports marketing : a strategic perspective",
+            "creator": "Matthew D. Shank",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Routledge",
+            "isbns": [
+                "9781317743446",
+                "131774344X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sports United States Marketing",
+                "Sports Economic aspects United States",
+                "Sports Aspect économique États-Unis",
+                "Sports Economic aspects",
+                "Sports Marketing",
+                "United States"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1081175812",
+            "title": "Data analytics in sports : how playing with data transforms the game",
+            "creator": "Janine M. Barlow",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "O'Reilly Media",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Sports Data processing",
+                "Sports Economic aspects",
+                "Big data",
+                "Information visualization",
+                "Sports Informatique",
+                "Sports Aspect économique",
+                "Données volumineuses",
+                "Visualisation de l'information"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1018473687",
+            "title": "A por más",
+            "creator": "Luis Villarejo",
+            "date": "2016",
+            "language": "spa",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "LID",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Athletes Spain",
+                "Athletes",
+                "Spain",
+                "Libros electrónicos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1018473663",
+            "title": "Real Madrid : el club del siglo XXI",
+            "creator": "Carlos Pinedo",
+            "date": "2017",
+            "language": "spa",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "LID",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Real Madrid Club de Fútbol",
+                "Soccer teams Spain Madrid",
+                "Soccer teams",
+                "Spain Madrid",
+                "Libros electrónicos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "949422775",
+            "title": "The ultimate player's guide to Skylanders SuperChargers : (unofficial guide)",
+            "creator": "Hayley Camille",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": [
+                "9780134423685",
+                "0134423682"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Skylanders, superchargers (Video game)",
+                "GAMES Board"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "903404129",
+            "title": "Sports Media : planning, production, and reporting",
+            "creator": "Bradley Schultz",
+            "date": "2005",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Focal Press",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Mass media and sports",
+                "Sports journalism",
+                "Radio broadcasting of sports",
+                "Television broadcasting of sports",
+                "Sports Public relations",
+                "Médias et sports",
+                "Presse sportive",
+                "Émissions sportives radiophoniques",
+                "Émissions sportives télévisées",
+                "Sports Relations publiques"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "981125835",
+            "title": "Football's secret trade : how the player transfer market was infiltrated",
+            "creator": "Alex Duff",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons Ltd",
+            "isbns": [
+                "9781119145455",
+                "1119145457",
+                "9781119145448",
+                "1119145449"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Soccer players Trading of",
+                "Soccer Economic aspects",
+                "SPORTS & RECREATION Soccer",
+                "Business Aspects",
                 "SPORTS & RECREATION",
                 "Electronic books"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1607922920",
-            "title": "The Bicycle-Train Chain Mobility Since 1900",
-            "creator": "Jan Ploeger",
-            "date": "2026",
+            "oclcNumber": "932248006",
+            "title": "Sports analytics and data science : winning the game with methods and models",
+            "creator": "Thomas W. Miller",
+            "date": "2015",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Taylor & Francis Group",
+            "publisher": "Pearson Education",
             "isbns": [
-                "1003705405",
-                "9781003705406",
-                "1040836437",
-                "9781040836439"
+                "9780133887419",
+                "0133887413"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Sustainable transportation Netherlands",
-                "Cycling Netherlands History 20th century",
-                "Choice of transportation Netherlands History 20th century",
-                "Mobilité durable (Transport) Pays-Bas",
-                "Cyclisme Pays-Bas Histoire 20e siècle",
-                "Transport Choix des modes Pays-Bas Histoire 20e siècle"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1056780031",
-            "title": "Statut de l'acteur dans l'Antiquité grecque et romaine",
-            "creator": "Christophe Hugoniot",
-            "date": "2004",
-            "language": "fre",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Presses universitaires François-Rabelais",
-            "isbns": [
-                "9782869061859",
-                "2869061854",
-                "2869063539",
-                "9782869063532"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1056779089",
-            "title": "Sport et sponsoring",
-            "creator": "Alain Ferrand",
-            "date": "1997",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "INSEP-Éditions",
-            "isbns": [
-                "9782865801602",
-                "2865801608",
-                "2865802469",
-                "9782865802463"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1602091372",
-            "title": "Sport, Cultural Identity, and Masculinity : Afghan and Pakistani Athletes in South Asia and the Global Diaspora",
-            "creator": "Umer Hussain",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Taylor & Francis Group",
-            "isbns": [
-                "9781040660409",
-                "1040660401"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports Social aspects Afghanistan",
-                "Sports Social aspects Pakistan",
-                "Male athletes Afghanistan Social conditions",
-                "Male athletes Pakistan Social conditions",
-                "Masculinity in sports Afghanistan",
-                "Masculinity in sports Pakistan",
-                "Sports and state Afghanistan",
-                "Sports and state Pakistan",
-                "South Asian diaspora",
-                "Sports Aspect social Afghānistān",
-                "Sports Aspect social Pākistān",
-                "Masculinité dans les sports Afghānistān",
-                "Masculinité dans les sports Pākistān",
-                "Sports Politique gouvernementale Afghānistān",
-                "Sports Politique gouvernementale Pākistān",
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1202565137",
-            "title": "Sport and Exercise Science",
-            "creator": "Matjaz Merc",
-            "date": "2018",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports",
-                "sports",
-                "Medicine",
-                "Physical Medicine and Rehabilitation",
-                "Exercise Physiology",
-                "Health Sciences"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1135846569",
-            "title": "Terrace Heroes",
-            "creator": "Graham Kelly",
-            "date": "2005",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Taylor & Francis",
-            "isbns": [
-                "9780203501023",
-                "0203501020",
-                "9780714653594",
-                "0714653594",
-                "9780714682945",
-                "0714682942",
-                "9781135762483",
-                "1135762481",
-                "9781135762520",
-                "113576252X",
-                "9781135762537",
-                "1135762538"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports",
-                "sports",
-                "Football (Soccer, Association football)",
-                "History of sport",
-                "Sports & outdoor recreation",
-                "Sports & Recreation / Soccer",
-                "Sports & Recreation / Cycling",
-                "Sports & Recreation / History",
-                "Stanley,matthews,tommy,lawton,eddie,hapgood,joe,mercer,stan,cullis"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1086484068",
-            "title": "Un festival sous le regard de ses spectateurs",
-            "creator": "Damien Féménias",
-            "date": "2008",
-            "language": "fre",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Presses universitaires de Rouen et du Havre",
-            "isbns": [
-                "9782877754552",
-                "2877754553",
-                "9791024010717"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1203775288",
-            "title": "Japan Through the Lens of the Tokyo Olympics Open Access",
-            "creator": "Barbara Holthus",
-            "date": "2020",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Routledge",
-            "isbns": [
-                "9781000057713",
-                "1000057712",
-                "9781000057591",
-                "1000057593"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1616073056",
-            "title": "Sport and Sustainability in Emerging Nations",
-            "creator": "Brendon Knott",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Taylor & Francis Group",
-            "isbns": [
-                "9781003527732",
-                "1003527736",
-                "9781040653869",
-                "1040653863",
-                "1040537766",
-                "9781040537763"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Economics",
-                "Sports",
-                "Économie politique",
-                "economics",
-                "sports",
-                "Sports & Recreation / Cultural & Social Aspects",
-                "Business & Economics / Development / Sustainable Development",
-                "Sports & Recreation / Business Aspects",
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1154177847",
-            "title": "Sports Finance",
-            "creator": "Brian Soebbing",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038428725",
-                "3038428728",
-                "9783038428718",
-                "303842871X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Gambling",
-                "Sports",
-                "sports"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1378722442",
-            "title": "The yards between us : a memoir of life, love, and football",
-            "creator": "R. K. Russell",
-            "date": "2023",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Andscape",
-            "isbns": [
-                "9781368081368",
-                "1368081363"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Russell, R. K., 1992-",
-                "Football players United States Biography",
-                "Bisexual men United States Biography",
-                "Joueurs de football américain États-Unis Biographies",
-                "BIOGRAPHY & AUTOBIOGRAPHY / Sports",
-                "BIOGRAPHY & AUTOBIOGRAPHY / LGBTQ+",
-                "SPORTS & RECREATION / Football",
-                "Bisexual men",
-                "Football players",
-                "Bisexual people",
-                "Men",
-                "United States",
-                "Autobiographies",
-                "autobiographies (literary works)",
-                "Biographies",
-                "LGBTQ+ biographies",
-                "Bisexual biographies",
-                "Bisexual autobiographies",
-                "LGBTQ+ autobiographies"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1410135375",
-            "title": "Muße und Gesellschaft",
-            "creator": "Gregor Dobler",
-            "date": "2019",
-            "language": "ger",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Mohr Siebeck",
-            "isbns": [
-                "9783161555664",
-                "316155566X"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Cultural studies",
-                "Leisure",
-                "Sociology"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "609863458",
-            "title": "Contested Waters : a Social History of Swimming Pools in America",
-            "creator": "Jeff Wiltse",
-            "date": "2007",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "University of North Carolina Press",
-            "isbns": [
-                "9780807888988",
-                "0807888982",
-                "9781469604664",
-                "1469604663"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Swimming pools Social aspects United States",
-                "Swimming pools United States History",
-                "Electronic books",
-                "Piscines Aspect social États-Unis",
-                "Piscines États-Unis Histoire",
-                "Livres numériques",
-                "e-books",
-                "POLITICAL SCIENCE Public Policy Cultural Policy",
-                "SOCIAL SCIENCE Anthropology Cultural",
-                "SOCIAL SCIENCE Popular Culture",
-                "Swimming pools",
-                "United States",
-                "History"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621844873",
-            "title": "Total immersion swimming : learn how to swim better, faster and easier",
-            "creator": "Terry Laughlin",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Video",
-            "specificFormat": "Digital",
-            "publisher": "Packt Publishing",
-            "isbns": [
-                "9781809206053",
-                "1809206057"
-            ],
-            "newFormat": "eVideo",
-            "subjects": [
-                "Swimming Training",
-                "Natation Entraînement",
-                "Instructional films",
-                "Nonfiction films",
-                "Internet videos",
-                "Films de formation",
-                "Films autres que de fiction",
-                "Vidéos sur Internet"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621843802",
-            "title": "The Monday morning agent",
-            "creator": "Chester Ismay",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Video",
-            "specificFormat": "Digital",
-            "publisher": "O'Reilly Media, Inc.",
-            "isbns": "",
-            "newFormat": "eVideo",
-            "subjects": [
-                "Football Data processing",
-                "Football Statistical methods",
-                "Football Mathematical models",
-                "Instructional films",
-                "Nonfiction films",
-                "Internet videos",
-                "Films de formation",
-                "Films autres que de fiction",
-                "Vidéos sur Internet"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621353123",
-            "title": "Videogame sciences and arts : 15th International Conference, VJ 2025, Maia-Porto, Portugal, December 4-5, 2025, Proceedings",
-            "creator": "VJ (Conference)",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032316424",
-                "3032316421"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Video games Congresses",
-                "Video games Design Congresses",
-                "Jeux vidéo Conception Congrès"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1236266916",
-            "title": "Southern Hunting in Black and White  : Nature, History, and Ritual in a Carolina Community",
-            "creator": "Stuart A. Marks",
-            "date": "1991",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Princeton University Press",
-            "isbns": [
-                "9780691226866",
-                "0691226865"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Statut social Caroline du Nord",
-                "Classes sociales Caroline du Nord",
-                "Chasse Aspect social Caroline du Nord",
-                "Chasse Caroline du Nord",
-                "North Carolina Relations raciales",
-                "North Carolina Moeurs et coutumes",
-                "North Carolina",
-                "Audubon Society",
-                "Beausejour (plantation)",
-                "Camellia Acres",
-                "Cape Fear River",
-                "Carolina hinterlands",
-                "Champion",
-                "Dual Champion, foxhounds",
-                "Elliott, William",
-                "Grand Champion",
-                "Highlanders",
-                "Jordan Creek",
-                "Lake Mattamuskeet",
-                "Mexican quail",
-                "National Wildlife Federation",
-                "Old Laurel Hill",
-                "Pee Dee River",
-                "agribusinessmen",
-                "agriculture",
-                "babbling (in dogs)",
-                "bag limit",
-                "bird shot",
-                "blacks",
-                "buck hunting",
-                "conservation",
-                "coon club",
-                "coon hunting",
-                "decoys",
-                "deer head, symbolism",
-                "doctors",
-                "domain of contestation",
-                "dove shoots",
-                "enculturation",
-                "equestrians",
-                "ethnography",
-                "farmers",
-                "field trials",
-                "folklore",
-                "fox trials",
-                "game farms",
-                "game warden",
-                "human issues, in hunting",
-                "identities",
-                "industrialization",
-                "kennels",
-                "landowners",
-                "market gunner",
-                "metaphor",
-                "partridge",
-                "plantation",
-                "rabbit"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621699363",
-            "title": "Mobile applications for assessing athletic performance : a lab in your hand",
-            "creator": "Filipe Manuel Clemente",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032304414",
-                "3032304415"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Sports sciences",
-                "Sports Physiological aspects",
-                "Athletic ability Testing",
-                "Mobile apps",
-                "Sciences du sport",
-                "Sports Aspect physiologique",
-                "Aptitude sportive Tests",
-                "Applications mobiles",
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1048185501",
-            "title": "Physical education of students",
-            "creator": "",
-            "date": "2013",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "KSADA, Ip Iermakov S.S",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Physical education and training Periodicals",
-                "Young adults Periodicals",
-                "Young adults Sports Periodicals",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1619445504",
-            "title": "Health-related fitness assessment in physical education : testing for learning",
-            "creator": "Ferdinando Cereda",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Palgrave Macmillan",
-            "isbns": [
-                "9783032309860",
-                "3032309867"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Physical education and training Study and teaching",
-                "Physical fitness Study and teaching",
-                "Physical fitness Measurement",
-                "Éducation physique Étude et enseignement",
-                "Condition physique Étude et enseignement",
-                "Condition physique Mesure",
-                "Electronic books"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1621489108",
-            "title": "中国象棋大全",
-            "creator": "及平 主编",
-            "date": "1994",
-            "language": "chi",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "东北朝鲜民族教育出版社",
-            "isbns": [
-                "9787543718487",
-                "7543718480"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Chinese chess",
-                "Échecs chinois (Jeu)"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "957612266",
-            "title": "Unsportsmanlike conduct : college football and the politics of rape",
-            "creator": "Jessica Luther",
-            "date": "2016",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Edge Of Sports : Akashic Books",
-            "isbns": [
-                "9781617755217",
-                "1617755214"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Rape in universities and colleges United States",
-                "Football players Moral and ethical aspects United States",
-                "College sports Moral and ethical aspects United States",
-                "Women college students Crimes against United States",
-                "Viol dans les universités États-Unis",
-                "Sports universitaires Aspect moral États-Unis",
-                "Étudiantes Crimes contre États-Unis",
+                "Sports Statistical methods",
+                "Sports Statistics",
+                "Sports Méthodes statistiques",
+                "Sports Statistiques",
                 "GAMES Gambling Sports",
                 "SPORTS & RECREATION Business Aspects",
                 "SPORTS & RECREATION Essays",
                 "SPORTS & RECREATION History",
                 "SPORTS & RECREATION Reference",
                 "TRAVEL Special Interest Sports",
-                "College sports Moral and ethical aspects",
-                "Rape in universities and colleges",
-                "Women college students Crimes against",
-                "United States",
-                "Electronic books"
+                "Sports",
+                "Statistics"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1569830658",
-            "title": "Muertes, funerales, biografías póstumas y deportes en la Argentina siglos XX y XXI. TomoI, La invención del panteón deportivo",
-            "creator": "Pablo Scharagrodsky",
-            "date": "2025",
+            "oclcNumber": "907477918",
+            "title": "Minecraft redstone essentials and must-do projects",
+            "creator": "Cori Dusmann",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Peachpit Press",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)",
+                "Electronic videos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "887736393",
+            "title": "The ultimate beginner's guide to Minecraft",
+            "creator": "Joel Comm",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Que",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Instructional films",
+                "Streaming video",
+                "Minecraft (Jeu)",
+                "Films de formation",
+                "Vidéo en continu",
+                "streaming video"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "759841528",
+            "title": "Making great games : an insider's guide to designing and developing the world's greatest video games",
+            "creator": "Michael Thornton Wyman",
+            "date": "2011",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Focal Press",
+            "isbns": [
+                "9780240812861",
+                "0240812867"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Authorship Case studies",
+                "Video games Design Case studies",
+                "Jeux vidéo Art d'écrire Études de cas",
+                "Jeux vidéo Conception Études de cas",
+                "Video games Authorship",
+                "Video games Design",
+                "Case studies",
+                "Études de cas"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "897921585",
+            "title": "Fantastic Minecraft structural designs, farms, and furnishings",
+            "creator": "James Clark",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Peachpit Press",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)",
+                "Electronic videos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "965915885",
+            "title": "Let's play Pokémon GO : Dein Praxis-Guide Vom Einsteiger zum Pokémon-Meister",
+            "creator": "Victoria Astrid Scholz",
+            "date": "2017",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "mitp Verlags",
+            "isbns": [
+                "9783958453302",
+                "3958453309"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Pokémon Go (Game)",
+                "Pokémon Go (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "969435361",
+            "title": "The Mushin way to peak performance : the path to productivity, balance, and success",
+            "creator": "Michael Veltri",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Ohn Wiley & Sons, Inc.",
+            "isbns": [
+                "9781119285274",
+                "1119285275",
+                "9781119285267",
+                "1119285267"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Aikido Psychological aspects",
+                "Aikido Philosophy",
+                "Performance",
+                "Problem solving",
+                "Success",
+                "Performance technology",
+                "Task Performance and Analysis",
+                "Problem Solving",
+                "Achievement",
+                "Aïkido Aspect psychologique",
+                "Aïkido Philosophie",
+                "Rendement au travail",
+                "Résolution de problème",
+                "Succès",
+                "GAMES Gambling Sports",
+                "SPORTS & RECREATION Business Aspects",
+                "SPORTS & RECREATION Essays",
+                "SPORTS & RECREATION History",
+                "SPORTS & RECREATION Reference",
+                "TRAVEL Special Interest Sports"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "848899824",
+            "title": "Learn cocos2d 2 : game development for iOS",
+            "creator": "Steffen Itterheim",
+            "date": "©2012",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress : Distributed to the Book trade worldwide by Springer Science+Business Media",
+            "isbns": [
+                "9781430244172",
+                "1430244178"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "iOS (Electronic resource)",
+                "IOS (Electronic resource)",
+                "iPhone (Smartphone) Programming",
+                "iPad (Computer) Programming",
+                "Video games Programming",
+                "iPhone (Téléphone intelligent) Programmation",
+                "iPad (Ordinateur) Programmation",
+                "Jeux vidéo Programmation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "707080964",
+            "title": "The business of sports : a primer for journalists",
+            "creator": "Mark Conrad",
+            "date": "©2011",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Routledge",
+            "isbns": [
+                "9780203835302",
+                "0203835301",
+                "9781136855528",
+                "1136855521"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Sports Economic aspects",
+                "Sports administration",
+                "Sports journalism",
+                "Sports Aspect économique",
+                "Sports Gestion",
+                "Presse sportive",
+                "SPORTS & RECREATION Essays",
+                "SPORTS & RECREATION History",
+                "SPORTS & RECREATION Business Aspects",
+                "SPORTS & RECREATION Reference",
+                "GAMES Gambling Sports",
+                "TRAVEL Special Interest Sports"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "858671190",
+            "title": "Leading teams : tools and techniques for successful team leadership from the sports world",
+            "creator": "Paolo Guenzi",
+            "date": "©2013",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Jossey-Bass",
+            "isbns": [
+                "9781118392126",
+                "1118392124",
+                "1299475566",
+                "9781299475564"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Coaching (Athletics)",
+                "Leadership",
+                "Teams in the workplace",
+                "Teamwork (Sports)",
+                "Success in business",
+                "Entraînement (Sports)",
+                "Équipes de travail",
+                "Sports Travail d'équipe",
+                "Succès dans les affaires",
+                "BUSINESS & ECONOMICS Management"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1018312715",
+            "title": "Leyendas del Atlético de Madrid : 110 jugadores que han escrito la historia del club rojiblanco",
+            "creator": "Nacho Montero",
+            "date": "2013",
             "language": "spa",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Prometeo",
+            "publisher": "LID Editorial Empresarial",
             "isbns": [
-                "9786316683977",
-                "6316683979"
+                "9788483567494",
+                "8483567490"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Athletes Death Social aspects Argentina",
-                "Funeral rites and ceremonies Argentina",
-                "Popular culture Argentina",
-                "Nationalism Argentina",
-                "Funérailles Rites et cérémonies Argentine",
-                "Culture populaire Argentine",
-                "Nationalisme Argentine",
-                "United States",
-                "HISTORY",
-                "SPORTS & RECREATION"
+                "Atlético de Madrid (Soccer team) History",
+                "Atlético de Madrid (Soccer team)",
+                "Soccer Spain Madrid History",
+                "Soccer players Spain Biography",
+                "Soccer",
+                "Soccer players",
+                "Spain",
+                "Spain Madrid",
+                "Biography",
+                "Biographies",
+                "History"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1352627290",
-            "title": "Landfalls of paradise  : cruising guide to the Pacific Islands",
-            "creator": "Earl R. Hinz",
-            "date": "©2006",
+            "oclcNumber": "793292024",
+            "title": "Cinematic game secrets for creative directors and producers : inspired techniques from industry legends",
+            "creator": "Rich Newman",
+            "date": "©2009",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "University of Hawai'i Press",
+            "publisher": "Focal Press/Elsevier",
             "isbns": [
-                "9780824845186",
-                "0824845188"
+                "0240810716",
+                "9780240810713",
+                "9780080928050",
+                "0080928056"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Yachting Oceania Guidebooks",
-                "Navigation de plaisance Océanie Guides",
-                "Oceania Guidebooks"
+                "Video games Design",
+                "Cinematography Special effects",
+                "Jeux vidéo Conception",
+                "Cinéma Effets spéciaux"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "4619479",
-            "title": "Gambling is for suckers!",
-            "creator": "Lindsay R. Curtis",
-            "date": "1966",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Texas Alcohol Narcotics Education, Inc.",
-            "isbns": "",
-            "newFormat": "Print Book",
-            "subjects": [
-                "Gambling",
-                "Wagers",
-                "Jeux de hasard",
-                "Paris (Jeux de hasard)",
-                "gambling"
-            ]
-        },
-        {
-            "topic": "58000000",
-            "oclcNumber": "1610831598",
-            "title": "Understanding big time athletics : how to lead your college through the chaos",
-            "creator": "Nell Gluckman",
-            "date": "2025",
+            "oclcNumber": "1399979065",
+            "title": "The Master of Game",
+            "creator": "Edward of Norwich",
+            "date": "2013",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "The Chronicle of Higher Education, Inc.",
-            "isbns": "",
+            "publisher": "University of Pennsylvania Press",
+            "isbns": [
+                "9780812200966",
+                "0812200969"
+            ],
             "newFormat": "eBook",
             "subjects": [
-                "College sports United States Management",
-                "College sports Law and legislation United States",
-                "College sports Economic aspects United States",
-                "Sports universitaires Aspect économique États-Unis",
-                "College sports Economic aspects",
-                "College sports Law and legislation",
-                "College sports Management",
-                "United States"
+                "Hunting Early works to 1800",
+                "Medieval and Renaissance Studies",
+                "Chasse Ouvrages avant 1800",
+                "HISTORY / Medieval",
+                "Hunting",
+                "Electronic books",
+                "Early works",
+                "History"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1614462769",
-            "title": "Sports, power, and resistance : an introduction to critical sports studies",
-            "creator": "Thomas Patrick Oates",
+            "oclcNumber": "936182886",
+            "title": "Das Minecraft Server-Buch",
+            "creator": "Timothy L. Warner",
+            "date": "2016",
+            "language": "ger",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "dpunkt.verlag",
+            "isbns": "",
+            "newFormat": "eBook",
+            "subjects": [
+                "Minecraft (Game)",
+                "Minecraft (Jeu)"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "903257756",
+            "title": "Get started with Minecraft",
+            "creator": "John Moltz",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Peachpit Press",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Minecraft (Game)",
+                "Video games",
+                "Video Games",
+                "Minecraft (Jeu)",
+                "Jeux vidéo",
+                "video games",
+                "Electronic videos"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "965383323",
+            "title": "Creating 2D games with Unity : build a complete 2D game from start to finish using the Unity game engine",
+            "creator": "Jon Manning",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "O'Reilly",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Unity (Electronic resource)",
+                "Video games Design",
+                "Streaming video",
+                "Jeux vidéo Conception",
+                "Vidéo en continu",
+                "streaming video"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1085513892",
+            "title": "Understanding game application development : with Xamarin. Forms and ASP.NET",
+            "creator": "Vincent Maverick S. Durano",
+            "date": "2019",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "9781484242643",
+                "1484242645"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Programming",
+                "Application software Development",
+                "Logiciels d'application Développement",
+                "Jeux vidéo Programmation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "953694734",
+            "title": "Beginning RPG Maker MV : start your adventures in role playing game design today!",
+            "creator": "Darrin Perez",
+            "date": "2016",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "148421966X",
+                "9781484219669"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Design",
+                "Video games Programming",
+                "Fantasy games",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Programmation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "936179946",
+            "title": "Make a 2D RPG in a weekend : with RPG Maker MV",
+            "creator": "Darrin Perez",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Apress",
+            "isbns": [
+                "1484217926",
+                "9781484217924"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Video games Design",
+                "Video games Programming",
+                "Fantasy games",
+                "Jeux vidéo Conception",
+                "Jeux vidéo Programmation"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1616676962",
+            "title": "Fantastic intimacy : how Final Fantasy XIV provides social belonging in Japan",
+            "creator": "Mattias van Ommen",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "University of Illinois Press",
+            "publisher": "Cornell East Asia Series an imprint of Cornell University Press",
             "isbns": [
-                "9780252049118",
-                "025204911X"
+                "9781501789908",
+                "1501789902",
+                "9781501789892",
+                "1501789899"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Athletes Political activity",
+                "Video games Social aspects Japan",
+                "Belonging (Social psychology) Japan",
+                "Final fantasy XIV (2013)",
+                "Appartenance (Psychologie sociale) Japon",
+                "Video & Electronic",
+                "GAMES",
+                "Media Studies",
+                "SOCIAL SCIENCE",
                 "Belonging (Social psychology)",
-                "Power (Social sciences)",
-                "Sports Sociological aspects",
-                "Sports Political aspects",
-                "Appartenance (Psychologie sociale)",
-                "Sports Aspect sociologique",
-                "Sports Aspect politique",
-                "History & Criticism",
-                "Film & Video",
-                "PERFORMING ARTS",
-                "Sociology of Sports",
-                "Athletes",
-                "Electronic books"
+                "Video games Social aspects",
+                "Japan",
+                "Electronic books",
+                "2013"
             ]
         },
         {
             "topic": "58000000",
-            "oclcNumber": "1617882710",
-            "title": "Digitalization and innovation in sport and sports science",
-            "creator": "Daniel Memmert",
-            "date": "2026",
-            "language": "eng",
+            "oclcNumber": "946526827",
+            "title": "Das grosse Minecraft-Buch",
+            "creator": "Stephen J. O'Brien",
+            "date": "2016",
+            "language": "ger",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer",
+            "publisher": "dpunkt.verlag",
             "isbns": [
-                "9783662730133",
-                "3662730138"
+                "3864919231",
+                "9783864919237"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Sports Technological innovations",
-                "Sports Data processing",
-                "Sports sciences Technological innovations",
-                "Sports sciences Data processing",
-                "Recreation Equipment and supplies",
-                "Artificial intelligence",
-                "Sports Innovations",
-                "Sciences du sport Innovations",
-                "Loisirs Matériel",
-                "Intelligence artificielle",
-                "artificial intelligence",
-                "Artificial Intelligence"
+                "Minecraft (Game) Handbooks, manuals, etc",
+                "Video games Handbooks, manuals, etc",
+                "Minecraft (Jeu) Guides, manuels, etc",
+                "Jeux vidéo Guides, manuels, etc",
+                "Minecraft (Game)",
+                "Video games",
+                "Handbooks and manuals"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1043603790",
+            "title": "Forever Blue : the Memoirs of a Lanier High School and University of Kentucky Football Coach",
+            "creator": "Willie Moseley",
+            "date": "2014",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "NewSouth Books",
+            "isbns": [
+                "9781603063487",
+                "160306348X"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "BIOGRAPHY & AUTOBIOGRAPHY Sports"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "1121138460",
+            "title": "Patty Berg : Pioneer Champion of Women's Golf",
+            "creator": "Kevin Kenny",
+            "date": "2019",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "McFarland & Company, Incorporated Publishers",
+            "isbns": [
+                "9781476637181",
+                "1476637180"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Berg, Patty, 1918-2006",
+                "Ladies Professional Golf Association History",
+                "Ladies Professional Golf Association",
+                "Women golfers United States Biography",
+                "Golfers United States Biography",
+                "Golfeuses États-Unis Biographies",
+                "Golfeurs États-Unis Biographies",
+                "Sports",
+                "Golf",
+                "BIOGRAPHY & AUTOBIOGRAPHY",
+                "SPORTS & RECREATION",
+                "Golfers",
+                "Women golfers",
+                "United States",
+                "Electronic books",
+                "Biographies",
+                "History"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "801413349",
+            "title": "Baseball. Shadow Ball",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Depressions 1929 United States",
+                "Sports United States",
+                "Crises économiques 1929 États-Unis",
+                "Sports États-Unis",
+                "Depressions",
+                "Politics and government",
+                "Sports",
+                "United States History 1901-1953",
+                "United States Politics and government 1901-1953",
+                "États-Unis Histoire 1901-1953",
+                "États-Unis Politique et gouvernement 1901-1953",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Webcast",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "1901-1953"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339584",
+            "title": "Baseball. Home",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Political activists United States History 20th century",
+                "Sports United States",
+                "Activistes États-Unis Histoire 20e siècle",
+                "Sports États-Unis",
+                "Political activists",
+                "Sports",
+                "United States History 1969-",
+                "États-Unis Histoire 1969-",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "Since 1900"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339573",
+            "title": "Baseball. A Whole New Ballgame",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Political activists United States History 20th century",
+                "Sports United States",
+                "Activistes États-Unis Histoire 20e siècle",
+                "Sports États-Unis",
+                "Political activists",
+                "Sports",
+                "United States History 1969-",
+                "États-Unis Histoire 1969-",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "Since 1900"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339542",
+            "title": "Baseball. The National Pastime",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Sports United States",
+                "World War, 1939-1945",
+                "Sports États-Unis",
+                "Guerre mondiale, 1939-1945",
+                "Sports",
+                "United States History 1945-1953",
+                "United States History 1953-1961",
+                "États-Unis Histoire 1945-1953",
+                "États-Unis Histoire 1953-1961",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "1939-1961"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339532",
+            "title": "A national heirloom",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Depressions 1929 United States",
+                "Sports United States",
+                "Crises économiques 1929 États-Unis",
+                "Sports États-Unis",
+                "Depressions",
+                "Politics and government",
+                "Sports",
+                "United States History 1901-1953",
+                "United States Politics and government 1901-1953",
+                "États-Unis Histoire 1901-1953",
+                "États-Unis Politique et gouvernement 1901-1953",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Webcast",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "1901-1953"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339527",
+            "title": "Baseball. The Faith of Fifty Million People",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Depressions 1929 United States",
+                "Immigrants United States",
+                "Industries United States History",
+                "Labor United States History",
+                "Sports United States",
+                "Crises économiques 1929 États-Unis",
+                "Travail États-Unis Histoire",
+                "Sports États-Unis",
+                "Depressions",
+                "Economic history",
+                "Immigrants",
+                "Industries",
+                "Labor",
+                "Politics and government",
+                "Sports",
+                "United States Economic conditions",
+                "United States History 1901-1953",
+                "United States Politics and government 1901-1953",
+                "États-Unis Conditions économiques",
+                "États-Unis Histoire 1901-1953",
+                "États-Unis Politique et gouvernement 1901-1953",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "1901-1953"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339522",
+            "title": "Baseball. Something Like a War",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Immigrants United States",
+                "Industries United States History",
+                "Labor United States History",
+                "Sports United States",
+                "Travail États-Unis Histoire",
+                "Sports États-Unis",
+                "Economic history",
+                "Immigrants",
+                "Industries",
+                "Labor",
+                "Sports",
+                "United States Economic conditions",
+                "États-Unis Conditions économiques",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet"
+            ]
+        },
+        {
+            "topic": "58000000",
+            "oclcNumber": "764339518",
+            "title": "Baseball. Our Game",
+            "creator": "Ken Burns",
+            "date": "[2011], ©1994",
+            "language": "eng",
+            "generalFormat": "Video",
+            "specificFormat": "Digital",
+            "publisher": "Films Media Group",
+            "isbns": "",
+            "newFormat": "eVideo",
+            "subjects": [
+                "Immigrants United States",
+                "Industries United States History",
+                "Labor United States History",
+                "Power (Social sciences) United States",
+                "Sports United States",
+                "Travail États-Unis Histoire",
+                "Pouvoir (Sciences sociales) États-Unis",
+                "Sports États-Unis",
+                "Economic history",
+                "Immigrants",
+                "Industries",
+                "Labor",
+                "Power (Social sciences)",
+                "Sports",
+                "Territorial expansion",
+                "United States Economic conditions 19th century",
+                "United States Territorial expansion",
+                "United States Colonial question",
+                "États-Unis Conditions économiques 19e siècle",
+                "États-Unis Expansion territoriale",
+                "United States",
+                "Educational films",
+                "Internet videos",
+                "Video recording",
+                "History",
+                "Films éducatifs",
+                "Vidéos sur Internet",
+                "1800-1899"
             ]
         }
     ]

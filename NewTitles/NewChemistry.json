@@ -1,1274 +1,865 @@
 {
-    "period": "October 2026",
-    "updated": "As of 05 November 2026",
+    "period": "November 2026",
+    "updated": "As of 07 December 2026",
     "records": [
         {
             "topic": "18000000",
-            "oclcNumber": "1453726826",
-            "title": "Discover electrochemistry",
-            "creator": "",
-            "date": "2024",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Springer NatureLink",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Electrochemistry Periodicals",
-                "Electrochemistry",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1417803534",
-            "title": "Indian journal of medical biochemistry",
-            "creator": "",
-            "date": "20uu",
-            "language": "eng",
-            "generalFormat": "Jrnl",
-            "specificFormat": "Digital",
-            "publisher": "Jaypee Brothers Medical Publishers Pvt. Ltd",
-            "isbns": "",
-            "newFormat": "eJournal, eMagazine",
-            "subjects": [
-                "Biochemistry Periodicals",
-                "Biochemistry",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "924686903",
-            "title": "Chimie des matériaux hybrides",
-            "creator": "Clément Sanchez",
-            "date": "2012",
-            "language": "fre",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Collège de France, Fayard",
-            "isbns": [
-                "9782722601635",
-                "272260163X",
-                "2821814828",
-                "9782821814820"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Polymers",
-                "Composite materials",
-                "Composite materials Chemical warfare",
-                "Chemistry",
-                "Physical Sciences & Mathematics",
-                "Organic Chemistry",
-                "Polymères",
-                "Composites",
-                "Composites Guerre chimique",
-                "polymers",
-                "composite material"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1154260656",
-            "title": "Seven Years of Membranes: Feature Paper 2017",
-            "creator": "Spas Kolev",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038429920",
-                "3038429929"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Chemistry",
-                "Chimie",
-                "chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1420155411",
-            "title": "Chemistry's metaphysics",
-            "creator": "Vanessa A. Seifert",
-            "date": "2024",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Cambridge University Press",
-            "isbns": [
-                "9781009238830",
-                "1009238833",
-                "9781009238854",
-                "100923885X"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1154260162",
-            "title": "Molecular Magnetism of Lanthanides Complexes and Networks",
-            "creator": "Kevin Bernot",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038429883",
-                "3038429880",
-                "9783038429876",
-                "3038429872"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Molecular crystals",
-                "Magnetism",
-                "Cristaux moléculaires",
-                "Magnétisme",
-                "magnetism"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1376198394",
-            "title": "Photocatalysis : fundamentals, materials and potential",
-            "creator": "Pierre Pichat",
-            "date": "2016",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038421849",
-                "3038421847",
-                "9783038421832",
-                "3038421839"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Photocatalysis",
-                "Photocatalyse"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1350304612",
-            "title": "Pyridine",
-            "creator": "Pratima Parashar Pandey",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "1838815643",
-                "9781838815646",
-                "1789234239",
-                "9781789234237"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Pyridine",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Bioorganic Chemistry",
-                "Organic Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1350304514",
-            "title": "Electrophoresis : life sciences practical applications",
-            "creator": "Oana-Maria Boldura",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "1838815961",
-                "9781838815967",
-                "1789235537",
-                "9781789235531"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Electrophoresis",
-                "Électrophorèse",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Analytical Chemistry",
-                "Bioorganic Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096849963",
-            "title": "Chromatography - The Most Versatile Method of Chemical Analysis",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535108131",
-                "9789535108139"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1350303443",
-            "title": "Biomaterials : Physics and Chemistry",
-            "creator": "Rosario Pignatello",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "1838813764",
-                "9781838813765",
-                "1789230659",
-                "9781789230659"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Chemistry, Physical and theoretical",
-                "Chimie physique et théorique",
-                "physical chemistry",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Materials Science",
-                "Biomaterials"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1371771053",
-            "title": "Advances in Computer Simulation Studies on Crystal Growth",
-            "creator": "Hiroki Nada",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI - Multidisciplinary Digital Publishing Institute",
-            "isbns": [
-                "9783038973577",
-                "3038973572",
-                "9783038973560",
-                "3038973564"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Crystal growth",
-                "Cristaux Croissance"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1325908573",
-            "title": "Hydrogels - Smart Materials for Biomedical Applications",
-            "creator": "Lăcrămioara Popa",
-            "date": "2019",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789858754",
-                "1789858755",
-                "9781789858761",
-                "1789858763",
-                "9781839621215",
-                "1839621214"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Colloids",
-                "Colloids in medicine",
-                "Colloïdes en médecine",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Materials Science",
-                "Polymers",
-                "Biomaterials"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1154295705",
-            "title": "Host-Guest Polymer Complexes",
-            "creator": "Alper Gurarslan",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038971955",
-                "3038971952",
-                "9783038971948",
-                "3038971944"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Polymers",
-                "Chemistry Study and teaching",
-                "Polymères",
-                "Chimie Étude et enseignement",
-                "polymers"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1325852656",
-            "title": "Density Functional Calculations - Recent Progresses of Theory and Application",
-            "creator": "Gang Yang",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789231328",
-                "1789231329",
-                "9781789231335",
-                "1789231337",
-                "9781838813277",
-                "1838813276"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Density functionals",
-                "Fonctionnelles densité",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Quantum Chemistry",
-                "Physical Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1202563487",
-            "title": "Free Radicals and Diseases",
-            "creator": "Rizwan Ahmad",
-            "date": "2016",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439991305",
-            "title": "Biomimetic and Bioinspired Membranes for New Frontiers in Sustainable Water Treatment Technology",
-            "creator": "Amira Abdelrasoul",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535145819",
-                "9789535145813",
-                "9535136623",
-                "9789535136620"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Biomimetic polymers",
-                "Polymères biomimétiques",
-                "Engineering",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Ecohydrology",
-                "Environmental Engineering"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439970966",
-            "title": "Metal-organic frameworks",
-            "creator": "Fahmina Zafar",
-            "date": "2016",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535166808",
-                "9789535166801",
-                "9535126636",
-                "9789535126638"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Metal-organic frameworks",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Materials Science",
-                "Metals and Nonmetals",
-                "Coordination Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1371772450",
-            "title": "Nuclear magnetic resonance spectroscopy",
-            "creator": "Teresa Lehmann",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI - Multidisciplinary Digital Publishing Institute",
-            "isbns": [
-                "9783038429944",
-                "3038429945",
-                "9783038429937",
-                "3038429937"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Nuclear magnetic resonance spectroscopy",
-                "Spectroscopie de la résonance magnétique nucléaire"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439949333",
-            "title": "Developments in near-infrared spectroscopy",
-            "creator": "Jan Skvaril",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535150928",
-                "9789535150923",
-                "9535130188",
-                "9789535130185"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Near infrared spectroscopy",
-                "Spectroscopie infrarouge proche",
-                "near-infrared spectroscopy",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Analytical Chemistry",
-                "Spectrometry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439935426",
-            "title": "Conducting polymers",
-            "creator": "Faris Yilmaz",
-            "date": "2016",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535166832",
-                "9789535166832",
-                "9535126911",
-                "9789535126911"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Conducting polymers",
-                "Polymères conducteurs",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Materials Science",
-                "Biochemistry",
-                "Polymers"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439899635",
-            "title": "Mass Spectrometry",
-            "creator": "Mahmood Aliofkhazraei",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535148052",
-                "9789535148050",
-                "9535132245",
-                "9789535132240",
-                "9789535132233",
-                "9535132237"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Mass spectrometry",
-                "Spectrométrie de masse",
-                "mass spectrometry",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Analytical Chemistry",
-                "Spectrometry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1325973586",
-            "title": "Cyclodextrin - A Versatile Ingredient",
-            "creator": "Poonam Arora",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789230680",
-                "1789230683",
-                "9781789230697",
-                "1789230691",
-                "9781838813796",
-                "1838813799"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Cyclodextrins",
-                "Cyclodextrins in pharmaceutical technology",
-                "Cyclodextrines",
-                "Cyclodextrines dans les techniques pharmaceutiques",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Bioorganic Chemistry",
-                "Organic Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096668414",
-            "title": "Analytical Chemistry",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535108379",
-                "9789535108375"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1439843431",
-            "title": "Graphene Materials : Structure, Properties and Modifications",
-            "creator": "Athanasios Ch Mitropoulos",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535148346",
-                "9789535148340",
-                "9535131400",
-                "9789535131403"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Chemistry",
-                "Chimie",
-                "chemistry",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Materials Science",
-                "Metals and Nonmetals",
-                "Solid-State Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096662962",
-            "title": "Ion Exchange Technologies",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535108360",
-                "9789535108368"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096904827",
-            "title": "Advanced Chemical Kinetics",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535138162",
-                "9789535138167"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Chemical kinetics",
-                "Cinétique chimique",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Chemistry",
-                "Chemical Kinetics",
-                "Physical Chemistry"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096661008",
-            "title": "Chromatography and Its Applications",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535103571",
-                "9789535103578"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1163805692",
-            "title": "Bioinspired Catechol-Based Systems: Chemistry and Applications",
-            "creator": "Marco d'Ischia",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038428145",
-                "3038428140"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Catechol",
-                "Catéchol"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096903154",
-            "title": "Advances in Photonic Crystals",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535109545",
-                "9789535109549"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096653147",
-            "title": "Nanocrystal",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9533071990",
-                "9789533071992"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096658771",
-            "title": "Neural Stem Cells - New Perspectives",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535110691",
-                "9789535110699"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1621843986",
-            "title": "Electrochemistry of selenium/tellurium in molten salts/ionic liquids",
-            "creator": "Jiguo Tu",
+            "oclcNumber": "1586280710",
+            "title": "Laboratory automation : fundamentals of electronics, mechanics, computer science, and flow techniques",
+            "creator": "Victor Cerdá",
             "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Springer ; Metallurgical Industry Press",
+            "publisher": "John Wiley & Sons, Inc.",
             "isbns": [
-                "9789819211548",
-                "9819211549"
+                "9781394435357",
+                "1394435355",
+                "9781394435371",
+                "1394435371"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Electrochemistry",
-                "Fused salts",
-                "Selenium",
-                "Tellurium",
-                "Électrochimie",
-                "Sels fondus",
-                "Sélénium",
-                "Tellure",
-                "selenium",
+                "Chemical laboratories Equipment and supplies",
+                "Chemical laboratories Data processing",
+                "Chemical laboratories Automation",
+                "Chimie Laboratoires Appareils et matériel",
+                "Chimie Laboratoires Automatisation"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1586280627",
+            "title": "Functional hydrogels : preparation, functionality, and applications. Volumes 1-2",
+            "creator": "Guodong Fu",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527854578",
+                "3527854576"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Colloids",
+                "Gels (Solutions colloïdales)",
+                "gel"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1602209172",
+            "title": "Hybrid water electrolysis : non-oxide electrocatalysts in small molecule oxidation",
+            "creator": "Myong Yong Choi",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527854479",
+                "3527854479",
+                "9783527854462",
+                "3527854460",
+                "9783527854455",
+                "3527854452"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Electrolysis",
+                "Électrolyse",
+                "electrolysis",
+                "Physical & Theoretical",
+                "Energy",
+                "SCIENCE",
+                "Materials Science",
+                "TECHNOLOGY & ENGINEERING",
+                "Chemistry",
                 "Electronic books"
             ]
         },
         {
             "topic": "18000000",
-            "oclcNumber": "1493047177",
-            "title": "Organic Chemistry : Structure, Function, and Practice",
-            "creator": "William B. Tucker",
-            "date": "2024",
+            "oclcNumber": "1577232156",
+            "title": "Chalcogenide nanophotonics",
+            "creator": "Tun Cao",
+            "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Taylor & Francis Group",
+            "publisher": "Wiley-VCH",
             "isbns": [
-                "9781040041024",
-                "1040041027"
+                "9783527844579",
+                "3527844570",
+                "9783527844562",
+                "3527844562",
+                "9783527844555",
+                "3527844554"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Chemistry, Organic",
-                "Organic reaction mechanisms"
+                "Chalcogenides",
+                "Nanophotonics",
+                "Chalcogénures",
+                "Nanophotonique",
+                "Optics & Light",
+                "Lasers & Photonics",
+                "TECHNOLOGY & ENGINEERING",
+                "Optics",
+                "Physics",
+                "SCIENCE",
+                "Electronic books",
+                "Optics & Photonics",
+                "Optical and Non-Linear Optical Materials",
+                "Photonics & Lasers"
             ]
         },
         {
             "topic": "18000000",
-            "oclcNumber": "1202549317",
-            "title": "Handbook of Stillinger-Weber Potential Parameters for Two-Dimensional Atomic Crystals",
-            "creator": "Jin-Wu Jiang",
-            "date": "2017",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096875431",
-            "title": "Protein Purification",
-            "creator": "",
-            "date": "19uu",
+            "oclcNumber": "1577247554",
+            "title": "Metal nanocluster catalysis : from fundamentals to applications",
+            "creator": "Manzhou Zhu",
+            "date": "2026",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "InTech",
+            "publisher": "Wiley-VCH",
             "isbns": [
-                "9533078316",
-                "9789533078311"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1202547954",
-            "title": "Natural Products and Cancer Drug Discovery",
-            "creator": "Farid A. Badria",
-            "date": "2017",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1326239003",
-            "title": "Fullerenes and Relative Materials - Properties and Applications",
-            "creator": "Natalia V. Kamanina",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789230222",
-                "1789230225",
-                "9781789230239",
-                "1789230233",
-                "9781838812812",
-                "1838812814"
+                "9783527852598",
+                "352785259X",
+                "9783527852611",
+                "3527852611",
+                "9783527852604",
+                "3527852603"
             ],
             "newFormat": "eBook",
             "subjects": [
-                "Fullerenes",
-                "Fullerènes",
-                "Condensed Matter Physics",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Material Science",
-                "Nanotechnology and Nanomaterials"
+                "Metal catalysts",
+                "Nanostructured materials",
+                "Catalyseurs métalliques",
+                "Nanomatériaux",
+                "Materials Science",
+                "Inorganic",
+                "Chemistry",
+                "SCIENCE",
+                "Industrial & Technical",
+                "TECHNOLOGY & ENGINEERING",
+                "Metal clusters",
+                "Electronic books"
             ]
         },
         {
             "topic": "18000000",
-            "oclcNumber": "1154210322",
-            "title": "Dendrimers: A Themed Issue in Honor of Professor Donald A. Tomalia on the Occasion of His 80th Birthday",
-            "creator": "Ashok Kakkar",
-            "date": "2018",
+            "oclcNumber": "1565285058",
+            "title": "Bioelectrocatalysis : From Electron Transfer Processes to Emerging Technological Applications",
+            "creator": "Shelley D. Minteer",
+            "date": "2025",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "MDPI",
+            "publisher": "Wiley",
             "isbns": [
-                "9783038973799",
-                "3038973793",
-                "9783038973782",
-                "3038973785"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Dendrimers",
-                "Macromolecules",
-                "Dendrimères"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1326194715",
-            "title": "Electrocatalysts for Fuel Cells and Hydrogen Evolution - Theory to Design",
-            "creator": "Abhijit Ray",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9781789848120",
-                "1789848121",
-                "9781789848137",
-                "178984813X",
-                "9781838817053",
-                "1838817050"
+                "9781394207770",
+                "1394207778",
+                "1394207794",
+                "9781394207794"
             ],
             "newFormat": "eBook",
             "subjects": [
                 "Electrocatalysis",
-                "Fuel cells",
                 "Électrocatalyse",
-                "Physical Sciences",
-                "Engineering and Technology",
+                "SCIENCE / Chemistry / Physical & Theoretical",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1602971006",
+            "title": "Density-based reactivity theory",
+            "creator": "Shubin Liu",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527853212",
+                "3527853219",
+                "9783527853229",
+                "3527853227",
+                "9783527853236",
+                "3527853235"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Density functionals",
+                "Reactivity (Chemistry)",
+                "Fonctionnelles densité",
+                "Réactivité (Chimie)",
+                "Physical & Theoretical",
                 "Chemistry",
-                "Physical Chemistry",
-                "Electrochemistry"
+                "SCIENCE",
+                "Computational & Molecular Modeling",
+                "Electronic books"
             ]
         },
         {
             "topic": "18000000",
-            "oclcNumber": "1202545843",
-            "title": "Application of Titanium Dioxide",
-            "creator": "Magdalena Janus",
-            "date": "2017",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1202545545",
-            "title": "Elastomers",
-            "creator": "Nevin Cankaya",
-            "date": "2017",
-            "language": "und",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": "",
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1350314777",
-            "title": "Uranium : Safety, Resources, Separation and Thermodynamic Calculation",
-            "creator": "Nasser S. Awwad",
-            "date": "2018",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "1789231191",
-                "9781789231199"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Uranium",
-                "uranium",
-                "Engineering",
-                "Physical Sciences",
-                "Engineering and Technology",
-                "Electrical and Electronic Engineering",
-                "Nuclear Engineering"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096941375",
-            "title": "Alkenes",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9535137670",
-                "9789535137672"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1616068329",
-            "title": "Photocatalysts : Applications and Attributes",
-            "creator": "Sher Bahadar Khan",
-            "date": "2019",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "IntechOpen",
-            "isbns": [
-                "9781839620584",
-                "1839620587",
-                "9781789854763",
-                "1789854768"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Photocatalysis",
-                "Photocatalyse"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1096648961",
-            "title": "Chemometrics in Practical Applications",
-            "creator": "",
-            "date": "19uu",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "InTech",
-            "isbns": [
-                "9535104381",
-                "9789535104384"
-            ],
-            "newFormat": "eBook",
-            "subjects": ""
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1154171456",
-            "title": "Asymmetric and Selective Biocatalysis",
-            "creator": "Cesar Mateo",
-            "date": "2019",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "MDPI",
-            "isbns": [
-                "9783038978473",
-                "3038978477"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Biocatalysis",
-                "Chemistry Study and teaching",
-                "Biocatalyse",
-                "Chimie Étude et enseignement"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1162192948",
-            "title": "Verse and transmutation : a corpus of Middle English alchemical poetry (critical editions and studies)",
-            "creator": "Anke Timmermann",
-            "date": "2013",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Brill",
-            "isbns": [
-                "9004254838",
-                "9789004254831",
-                "9789004254848",
-                "9004254846"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Alchemy Sources",
-                "Manuscripts, English (Middle)",
-                "Alchimie Sources",
-                "Manuscrits anglais (moyen anglais)",
-                "History of science",
-                "Alchemy",
-                "poetry",
-                "Sources",
-                "Poetry",
-                "Poésie",
-                "History",
-                "Early modern period",
-                "Manuscript",
-                "Middle English",
-                "Richard Carpenter (musician)",
-                "Spain"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1621355043",
-            "title": "Nanochemistry : the key to sustainable engineering",
-            "creator": "Shrikaant Kulkarni",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032070173",
-                "3032070171"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Nanochemistry",
-                "Sustainable engineering",
-                "Ingénierie durable"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1621301936",
-            "title": "Biomacromolecular crystallization across experimentation and modeling",
-            "creator": "Joana Ferreira",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "Springer",
-            "isbns": [
-                "9783032404329",
-                "3032404320"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Crystallization",
-                "Biomolecules",
-                "Crystalline polymers",
-                "Biomolécules",
-                "Polymères cristallins"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1613424658",
-            "title": "Alchemy in Byzantium",
-            "creator": "Gerasimos Merianos",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "Digital",
-            "publisher": "De Gruyter",
-            "isbns": [
-                "9783111590172",
-                "3111590178",
-                "9783111589619",
-                "3111589617"
-            ],
-            "newFormat": "eBook",
-            "subjects": [
-                "Alchemy Byzantine Empire",
-                "Science, Medieval",
-                "Alchimie Empire byzantin",
-                "Sciences médiévales",
-                "HISTORY / Ancient / General",
-                "HISTORY / Byzantine Empire",
-                "SCIENCE / History",
-                "MEDICAL / History",
-                "Alchemy",
-                "Byzantine Empire"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1463663852",
-            "title": "Quantitative chemical analysis",
-            "creator": "Daniel C. Harris",
-            "date": "2026",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Macmillan Learning",
-            "isbns": [
-                "9781319589974",
-                "1319589979",
-                "9781319591380",
-                "1319591388",
-                "9781319487706",
-                "131948770X"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Analytical chemistry Quantitative",
-                "Chemistry Techniques, Analytical",
-                "Analyse quantitative (Chimie)",
-                "Textbooks",
-                "Instructional and educational works",
-                "Matériel d'éducation et de formation"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1482188443",
-            "title": "Organic chemistry",
-            "creator": "David R. Klein",
-            "date": "2025",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "John Wiley & Sons, Inc.",
-            "isbns": [
-                "9781394189373",
-                "1394189370"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Chemistry, Organic Textbooks",
-                "Chemistry, Organic",
-                "Chimie organique",
-                "organic chemistry",
-                "textbooks",
-                "Textbooks",
-                "Manuels d'enseignement supérieur"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "1621353102",
-            "title": "JEE main 2013-2026 : chemistry chapter-wise and topic-wise",
-            "creator": "Vishal Joshi",
+            "oclcNumber": "1621250899",
+            "title": "Sustainable approaches for catalytic bond functionalization",
+            "creator": "Supriya Rej",
             "date": "2027",
             "language": "eng",
             "generalFormat": "Book",
             "specificFormat": "Digital",
-            "publisher": "Pearson India",
+            "publisher": "Wiley-VCH",
             "isbns": [
-                "9789379232472",
-                "9379232470"
+                "9783527853458",
+                "3527853456"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Organic compounds Synthesis Environmental aspects",
+                "Composés organiques Synthèse Aspect de l'environnement",
+                "Organic",
+                "Industrial & Technical",
+                "Chemistry",
+                "SCIENCE",
+                "Materials Science",
+                "TECHNOLOGY & ENGINEERING",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1609930564",
+            "title": "Multicomponent reactions: applications in organic synthesis and",
+            "creator": "Mariateresa Giustiniano",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527853793",
+                "3527853790",
+                "9783527853779",
+                "3527853774"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Organic compounds Synthesis",
+                "Composés organiques Synthèse"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1581153944",
+            "title": "Defect engineering in photocatalysis : from fundamentals to applications",
+            "creator": "Chuan-Yi Wang",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527849826",
+                "3527849823",
+                "9783527849802",
+                "3527849807"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Photocatalysis",
+                "Chemistry",
+                "Electronic books",
+                "Photocatalyse",
+                "Chimie",
+                "Livres numériques",
+                "chemistry",
+                "e-books",
+                "Water Purification",
+                "Catalysis",
+                "Photochemistry",
+                "Properties of Materials"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1612462808",
+            "title": "Electrochemical strategies in organic synthesis",
+            "creator": "Goutam Brahmachari",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527854257",
+                "3527854258",
+                "9783527854233",
+                "3527854231"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Organic compounds Synthesis",
+                "Composés organiques Synthèse",
+                "Organic",
+                "Physical & Theoretical",
+                "Chemistry",
+                "SCIENCE",
+                "Materials Science",
+                "TECHNOLOGY & ENGINEERING",
+                "Electrochemical analysis",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1612506785",
+            "title": "Zeolite catalysis for low-carbon molecule conversion : synthesis, characterization, and applications",
+            "creator": "Xingang Li",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527841820",
+                "3527841822",
+                "9783527841837",
+                "3527841830",
+                "9783527841813",
+                "3527841814"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Catalysis",
+                "Molecules",
+                "Catalyse",
+                "Materials Science",
+                "Industrial & Technical",
+                "Chemistry",
+                "SCIENCE",
+                "TECHNOLOGY & ENGINEERING",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1587399317",
+            "title": "Late-stage functionalization and diversification in organic synthesis : methods and applications",
+            "creator": "Tatiana Besset",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527848454",
+                "3527848452",
+                "9783527848430",
+                "3527848436"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Organic compounds Synthesis",
+                "Functional organic materials",
+                "Composés organiques Synthèse"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1587408093",
+            "title": "Electroactive polymer-based smart materials and applications",
+            "creator": "Raneesh B.",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc. ; Scrivener Publishing LLC",
+            "isbns": [
+                "9781394214495",
+                "1394214499",
+                "9781394214501",
+                "1394214502",
+                "9781394214488",
+                "1394214480"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Conducting polymers",
+                "Polymères conducteurs",
+                "Chemical & Biochemical",
+                "TECHNOLOGY & ENGINEERING",
+                "Smart materials",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1587400958",
+            "title": "Photocatalysts based on carbon scaffolds : environmental and industrial applications",
+            "creator": "Ramesh Oraon",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527847365",
+                "3527847367"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Photocatalysis",
+                "Carbon",
+                "Photocatalyse",
+                "Carbone"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1582276931",
+            "title": "Sustainable analytical chemistry : methods, materials, and applications",
+            "creator": "Chaudhery Mustansar Hussain",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394333363",
+                "1394333366",
+                "9781394333349",
+                "139433334X",
+                "9781394333356",
+                "1394333358"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Analytical chemistry",
+                "Green chemistry",
+                "Chimie analytique",
+                "Chimie verte",
+                "chemical analysis",
+                "Analytic",
+                "Industrial & Technical",
+                "Chemistry",
+                "SCIENCE",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1621740909",
+            "title": "Charged aerosol detection for liquid chromatography and related separation techniques",
+            "creator": "I. N. Acworth",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394300631",
+                "1394300638"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Liquid chromatography",
+                "Chromatographie en phase liquide",
+                "liquid chromatography",
+                "Analytic",
+                "Biotechnology",
+                "SCIENCE",
+                "Chemistry",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1564842609",
+            "title": "A chemist's guide to valence bond theory : insights into chemical bonding, reactivity, and excited states",
+            "creator": "Sason S. Shaik",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394238804",
+                "1394238800",
+                "9781394238828",
+                "1394238827",
+                "9781394238811",
+                "1394238819"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Valence (Theoretical chemistry)",
+                "Chemical engineering",
+                "Valence (Chimie théorique)",
+                "Génie chimique",
+                "chemical engineering"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1564842255",
+            "title": "Radical brook rearrangement",
+            "creator": "Xiao Shen",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley-VCH",
+            "isbns": [
+                "9783527850242",
+                "3527850244",
+                "9783527850235",
+                "3527850236"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Organic compounds Synthesis",
+                "Radicals (Chemistry)",
+                "Chemical reactions",
+                "Composés organiques Synthèse",
+                "Radicaux (Chimie)",
+                "Réactions organiques (Chimie)",
+                "MEDICAL / Pharmacy",
+                "SCIENCE / Chemistry / Organic",
+                "SCIENCE / Chemistry / Physical & Theoretical",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1569102276",
+            "title": "Computational bioinorganics : from description to prediction",
+            "creator": "Jean-Didier Marechal",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Wiley",
+            "isbns": [
+                "9781119415152",
+                "1119415152",
+                "9781119415091",
+                "1119415098",
+                "9781119415244",
+                "1119415241"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Bioinorganic chemistry Data processing",
+                "Bioinorganic chemistry",
+                "Computational chemistry",
+                "Biochemistry",
+                "Life Sciences",
+                "SCIENCE",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1591752379",
+            "title": "Hypervalent iodine compounds : synthesis and applications",
+            "creator": "Viktor V. Zhdankin",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "John Wiley & Sons, Inc.",
+            "isbns": [
+                "9781394307647",
+                "1394307640",
+                "9781394307623",
+                "1394307624",
+                "9781394307630",
+                "1394307632"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Iodine compounds",
+                "Hypervalence (Theoretical chemistry)",
+                "Iode Composés",
+                "Hypervalence (Chimie théorique)",
+                "Organic",
+                "Pharmacology",
+                "MEDICAL",
+                "Industrial & Technical",
+                "Chemistry",
+                "SCIENCE",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1628259812",
+            "title": "Laser-induced breakdown spectroscopy : fundamentals and applications",
+            "creator": "Reinhard Noll",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Springer",
+            "isbns": [
+                "9783031853708",
+                "3031853709"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Laser-induced breakdown spectroscopy",
+                "Spectroscopie de plasma induit par laser",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "982121296",
+            "title": "Electroanalytical chemistry : a series of advances, Volume 27",
+            "creator": "Allen J. Bard",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "CRC Press Taylor & Francis Group",
+            "isbns": [
+                "9781351981675",
+                "1351981676",
+                "9781351981668",
+                "1351981668",
+                "9781351981651",
+                "135198165X",
+                "9781315270302",
+                "1315270307"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Electrochemical analysis",
+                "Analytical chemistry",
+                "Analyse électrochimique",
+                "Chimie analytique",
+                "chemical analysis",
+                "SCIENCE Chemistry Analytic"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1623434881",
+            "title": "Molecular manipulation by plasmonic nanostructures at electrified interfaces : towards polariton electrochemistry",
+            "creator": "Nobuaki Oyamada",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Springer",
+            "isbns": [
+                "9789819211876",
+                "9819211875"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Electrochemistry",
+                "Polaritons",
+                "Plasmons (Physics)",
+                "Électrochimie",
+                "Plasmons"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1616140481",
+            "title": "Nonthermal extraction technologies of polysaccharides : principles, techniques, characterization, and applications",
+            "creator": "Seyed Mohammad Taghi Gharibzahedi",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443440502",
+                "0443440506"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Extraction (Chemistry)",
+                "Polysaccharides Synthesis",
+                "Extraction (Chimie)"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1621189740",
+            "title": "Lattice Dynamics of Molecular Crystals and Weak Chemical Interactions : Investigation Using Raman Spectroscopy Methods",
+            "creator": "Boris Kolesov",
+            "date": "2026",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Elsevier",
+            "isbns": [
+                "9780443415500",
+                "0443415501"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Raman spectroscopy",
+                "Molecular crystals"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1610425437",
+            "title": "Cyclodextrin glucanotransferase : a comprehensive guide from gene to applications",
+            "creator": "Kiransinh Rajput",
+            "date": "2027",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Academic Press",
+            "isbns": [
+                "9780443416958",
+                "0443416958"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Cyclodextrins Biotechnology",
+                "Cyclodextrins Industrial applications",
+                "Enzymes Industrial applications",
+                "Enzymes Biotechnology",
+                "Cyclodextrines Applications industrielles",
+                "Enzymes Applications industrielles",
+                "Enzymes Biotechnologie",
+                "Cyclodextrines Biotechnologie"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "895206672",
+            "title": "Basic concept of inorganic chemistry",
+            "creator": "D. N. Singh",
+            "date": "©2012",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Dorling Kinderley",
+            "isbns": [
+                "9789332503205",
+                "9332503206",
+                "8131768619",
+                "9788131768617"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Chemistry, Inorganic",
+                "Mineralogical chemistry",
+                "Chimie inorganique",
+                "inorganic chemistry"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "893676508",
+            "title": "Ion beam treatment of polymers : application aspects from medicine to space",
+            "creator": "A. V. Kondyurin",
+            "date": "2015",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Elsevier",
+            "isbns": [
+                "9780080999180",
+                "0080999182",
+                "0080994458",
+                "9780080994451"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Polymers Effect of radiation on",
+                "Ion bombardment Industrial applications",
+                "Polymères Effets du rayonnement sur",
+                "Bombardement ionique Applications industrielles",
+                "Electronic books"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "820028371",
+            "title": "Fundamentals of chemical engineering thermodynamics",
+            "creator": "Themis Matsoukas",
+            "date": "©2013",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Prentice Hall",
+            "isbns": [
+                "9780132693158",
+                "0132693151",
+                "0132693062",
+                "9780132693066"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Thermodynamics Textbooks",
+                "Chemical engineering Textbooks",
+                "Chemical engineering",
+                "Thermodynamics",
+                "Thermodynamik",
+                "Phasenumwandlung",
+                "Textbooks"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "901690677",
+            "title": "Advanced organic chemistry : reactions and mechanisms",
+            "creator": "Maya Shankar Singh",
+            "date": "2007",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Dorling Kindersley (India)",
+            "isbns": [
+                "9788131785324",
+                "8131785327",
+                "8131711072",
+                "9788131711071"
+            ],
+            "newFormat": "eBook",
+            "subjects": [
+                "Chemistry, Organic",
+                "Chimie organique",
+                "organic chemistry"
+            ]
+        },
+        {
+            "topic": "18000000",
+            "oclcNumber": "1005351400",
+            "title": "A complete resource book in chemistry for JEE Main 2017",
+            "creator": "Atul Singhal",
+            "date": "2017",
+            "language": "eng",
+            "generalFormat": "Book",
+            "specificFormat": "Digital",
+            "publisher": "Pearson",
+            "isbns": [
+                "9789332579194",
+                "9332579199"
             ],
             "newFormat": "eBook",
             "subjects": [
                 "Chemistry Examinations Study guides",
-                "Chimie Examens Guides de l'étudiant"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "2450872",
-            "title": "Strukturbericht",
-            "creator": "",
-            "date": "1931-1943",
-            "language": "ger",
-            "generalFormat": "Jrnl",
-            "specificFormat": "",
-            "publisher": "Akademische Verlagsgesellschaft",
-            "isbns": "",
-            "newFormat": "Journal, Magazine",
-            "subjects": [
-                "Crystallography Periodicals",
-                "Crystallography Bibliography Periodicals",
-                "Crystallography",
-                "Bibliographies",
-                "Periodicals"
-            ]
-        },
-        {
-            "topic": "18000000",
-            "oclcNumber": "914290671",
-            "title": "Chemical principles",
-            "creator": "Steven S. Zumdahl",
-            "date": "2017",
-            "language": "eng",
-            "generalFormat": "Book",
-            "specificFormat": "PrintBook",
-            "publisher": "Cengage Learning",
-            "isbns": [
-                "9781305581982",
-                "1305581989",
-                "9781305861954",
-                "1305861957"
-            ],
-            "newFormat": "Print Book",
-            "subjects": [
-                "Chemistry Textbooks",
-                "Chemistry",
-                "Textbooks"
+                "JEE (Educational test)",
+                "Chimie Examens Guides de l'étudiant",
+                "Chemistry Examinations",
+                "examination study guides",
+                "Study guides",
+                "Guides de l'étudiant"
             ]
         }
     ]
